@@ -8,3 +8,6 @@ env/
 # --- IDE 設定檔 ---
 .vscode/
 .idea/
+
+# Agent
+.agents

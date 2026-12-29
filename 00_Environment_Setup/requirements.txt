@@ -26,3 +26,9 @@ ddddocr
 
 # 讓 Jupyter能夠與Python 環境溝通的橋樑
 ipykernel
+
+# 將雜亂的HTML內容轉換為整潔的JSON或Markdown格式
+# crawl4ai
+
+# Microsoft 主導開發的瀏覽器自動化工具
+# playwright

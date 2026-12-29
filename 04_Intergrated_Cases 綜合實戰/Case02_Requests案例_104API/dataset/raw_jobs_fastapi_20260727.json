@@ -1,0 +1,2418 @@
+[
+    {
+        "編號": 1,
+        "發布日期": "20260727",
+        "職缺名稱": "[行政]生成式AI工程師",
+        "工作內容": "作為生成式 AI 工程師，你將運用生成式 AI 技術解決實際問題，負責開發與維護應用於醫療場景與行政流程的各類服務。你將參與從應用系統設計、模型整合，到服務部署的完整開發流程，推動生成式 AI 在實務場域的落地應用。\n同時，也將運用提示詞設計（Prompt Engineering）技巧，協助優化大型語言模型（LLM）的輸出效果，提升內容的品質與準確性。\n此職務將結合應用開發與提示詞優化兩方面的專業能力，以提升臨床與行政作業的效率與體驗。\n\n工作內容：\n1. 擴充與維護現有 AI 平台服務及相關應用。\n2. 協助現有系統與 AI 應用進行初步且深入的整合。\n3. 運用提示工程相關專業，設計、建立與優化大型語言模型（LLM）的提示詞。\n4. 進行生成式 AI 應用的整合與開發工作。\n5. 開發與維護基於 RAG 架構的聊天機器人應用。\n6. 開發與維護 AutoGen Agent 應用服務。\n\n必要條件：\n1. 具備兩年以上 .NET 系統開發經驗。\n2. 熟悉 MS SQL。\n3. 熟悉至少一種前端框架。\n4. 熟悉 RESTful API，並具備前後端分離架構開發的實務經驗。\n5. 能針對各種應用情境進行需求拆解與分析。\n6. 積極參與跨部門溝通與協作，確保專案順利達成目標。\n7. 熟悉 Git 版本控制的基本操作。\n\n加分條件：\n1. 熟悉 Python，並具備 FastAPI 與 VLLM 的實務經驗。\n2. 具備使用 Semantic Kernel 或 LangChain 等開發框架的實務經驗。\n3. 熟悉向量資料庫，並具備相關應用開發的實務經驗。\n4. 具備獨立規劃並建構完整系統架構的能力，包含中介層設計、驗證/授權機制、服務分層與介面設計等實務經驗。\n5. 具備使用 AutoGen 開發 Agent 應用的實務經驗。\n6. 擁有醫療領域背景或實際參與醫療相關應用開發的實務經驗。\n7. 具備使用 Docker、Kubernetes 等容器化技術進行模型部署的經驗。",
+        "公司名稱": "新光醫院_新光醫療財團法人新光吳火獅紀念醫院",
+        "產業描述": "醫院",
+        "最低薪資": 41355,
+        "最高薪資": 70000,
+        "學歷要求代碼清單": [
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001002018",
+                "description": "Git"
+            },
+            {
+                "code": "12001003086",
+                "description": "PyTorch"
+            },
+            {
+                "code": "12001003087",
+                "description": "tensorflow"
+            }
+        ],
+        "目前應徵人數": 6,
+        "工作連結": "https://www.104.com.tw/job/8bxxi"
+    },
+    {
+        "編號": 2,
+        "發布日期": "20260720",
+        "職缺名稱": "軟體工程師",
+        "工作內容": "＊此職務為子公司樺宥職缺\n    工作地點及福利皆與先鋒機械相同。\n\n我們是台灣知名電纜設備製造商，積極投入智慧工廠與 IIoT（Industrial IoT）設備開發。\n加入我們，與跨領域專家共同打造高效的智慧視覺檢測系統。\n\n你將參與的工作內容：\n● 資料處理：使用 Python、OpenCV、NumPy 等進行資料特徵分析。\n● 感測器系統整合：感測器整合與系統串接。\n● 系統開發與優化：撰寫與優化系統性能、API 設計\n\n基本條件：\n● 具備 Linux 作業系統環境經驗。\n● 了解 Multiprocessing、Threading、IPC（進程間通訊）\n● 具備良好的問題分析與獨立開發能力。\n\n 加分項目：\n● 具備 TensorFlow、PyTorch、YOLO 等機器學習/深度學習開發經驗。\n● FastAPI 或其他 API 開發經驗。\n● Docker、Modbus、MongoDB。\n\n歡迎你加入我們，一起打造能夠真正落地的工業智慧應用！\n有興趣者請附上履歷與作品（若有 GitHub 或專案更佳）\n詳情請見：https://www.pioneerm.com/tw/index",
+        "公司名稱": "先鋒機械股份有限公司",
+        "產業描述": "金屬加工用機械製造修配業",
+        "最低薪資": 45000,
+        "最高薪資": 65000,
+        "學歷要求代碼清單": [
+            4,
+            5
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001001007",
+                "description": "Linux"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            }
+        ],
+        "目前應徵人數": 6,
+        "工作連結": "https://www.104.com.tw/job/8ocyj"
+    },
+    {
+        "編號": 3,
+        "發布日期": "20260612",
+        "職缺名稱": "Senior AI Engineer (LLM & Audio)",
+        "工作內容": "**Responsibilities\n1.\tAI Core Feature Development: Design and implement LLM/Audio-based applications, including the development of RAG architectures, Chat Q/A systems, and highly accurate long-context/meeting summarization features.\n2.\tSystematic Prompt Engineering: Optimize prompts across complex contexts and various use cases. Ensure the system consistently outputs structured data to accurately extract key meeting takeaways and Action Items.\n3.\tBackend Architecture & Deployment: Participate in API development and architectural planning for AI applications. Containerize models and apps (Docker), deploy them to Linux servers, and help maintain CI/CD pipelines and daily system operations.\n4.\tModel Inference Optimization & Tech Integration: Evaluate and adopt LLM acceleration frameworks (e.g., vLLM, llama.cpp) to enhance system performance. Assist in researching and designing architectures to deploy audio processing or AI models onto Edge devices (NPU).\n5.\tCross-Functional Collaboration: Work closely with PMs and other engineering teams to define product requirements and design system workflows. Actively utilize AI-assisted tools to optimize the team's overall development efficiency.\n\n**Job Requirements\n【Basic Qualifications】\n1.\tLLM Application Development: Practical experience in developing Large Language Model (LLM) applications. Proficient in Chat Q/A, RAG (Retrieval-Augmented Generation) architectures, and long-context/document summarization techniques.\n2.\tPrompt Engineering: Proven ability to systematically tune and optimize prompts to consistently output structured data (e.g., JSON) for precise extraction of meeting summaries and Action Items.\n3.\tSystem Deployment & Version Control: Familiarity with Python and Linux environments. Solid understanding of Docker containerization, GitLab version control, and basic CI/CD pipelines, along with hands-on server-side deployment experience.\n4.\tAI Tool Utilization: Proficiency in leveraging various AI-assisted development tools to enhance overall engineering and workflow efficiency.\n【How to Stand Out】\n1.\tAudio & Text AI Processing: Experience in developing and training ASR (Automatic Speech Recognition), Speaker Diarization, or speech frontend technologies. Familiarity with low-level audio processing (e.g., FFmpeg) or real-time streaming (e.g., WebRTC, WebSocket) is a strong plus.\n2.\tWorkflow & Context Design: Practical experience in designing complex system workflows and Context Engineering.\n3.\tModel Deployment & Acceleration: Hands-on experience with LLM inference deployment and acceleration techniques. Familiarity with frameworks such as llama.cpp, sglang, vLLM, or BentoML.\n4.\tEdge Computing Integration: Ability to optimize AI models, with conceptual knowledge and practical experience in deploying models to Edge Devices or NPUs.\n5.\tBackend & API Development: Familiarity with backend frameworks (e.g., FastAPI, Flask, or Node.js). Experience in API integration and connecting internal/external systems.\n6.\tDatabase Management: Experience in the architectural design and operation of relational and non-relational databases (e.g., PostgreSQL, Redis).\n7.\tServer Operations & Management: Experience managing model execution across multiple servers, configuring load balancing, and handling daily system operations.",
+        "公司名稱": "耐能智慧股份有限公司",
+        "產業描述": "電腦軟體服務業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [],
+        "目前應徵人數": 4,
+        "工作連結": "https://www.104.com.tw/job/8z5sl"
+    },
+    {
+        "編號": 4,
+        "發布日期": "20260727",
+        "職缺名稱": "AI應用工程師",
+        "工作內容": "你將參與 AI 解決方案從開發到導入的完整流程，將 AI 技術真正應用於企業現場。\n\n工作內容包括：\n  開發 AI 應用與企業 AI 解決方案\n  建置 AI Agent、LLM 與 RAG 等 AI 應用\n  開發 AIoT、異常分析及智慧監測系統\n  整合 IoT 裝置、Gateway 與雲端平台\n  參與企業專案需求分析、PoC 驗證與系統導入\n  協助客戶解決技術問題，持續優化系統\n  持續研究並導入最新 AI 技術\n\n我們希望你\n  熟悉 Python 程式開發\n  具備良好的程式設計與問題分析能力\n  熟悉 Linux 開發環境\n  對 AI、Machine Learning 或 LLM 技術充滿興趣\n  樂於學習新技術，並勇於接受挑戰\n  具備良好的溝通能力，願意與客戶共同解決問題\n\n具備以下經驗尤佳\n  LLM、AI Agent 或 RAG 應用開發\n  Machine Learning 或資料分析\n  FastAPI、Docker、Git\n  MQTT 或 IoT 系統整合\n  雲端平台或資料庫開發",
+        "公司名稱": "助成國際股份有限公司",
+        "產業描述": "電子通訊／電腦週邊零售業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            4,
+            5
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001001007",
+                "description": "Linux"
+            },
+            {
+                "code": "12001002003",
+                "description": "MCU"
+            },
+            {
+                "code": "12001003008",
+                "description": "C"
+            },
+            {
+                "code": "12001007071",
+                "description": "TCP/IP"
+            },
+            {
+                "code": "12003002029",
+                "description": "WLAN"
+            },
+            {
+                "code": "12003002020",
+                "description": "RF"
+            },
+            {
+                "code": "12003002001",
+                "description": "3G"
+            },
+            {
+                "code": "12004001002",
+                "description": "ARM"
+            },
+            {
+                "code": "12004001001",
+                "description": "ADC"
+            },
+            {
+                "code": "12004001003",
+                "description": "ASIC"
+            },
+            {
+                "code": "12004001012",
+                "description": "Drivers"
+            },
+            {
+                "code": "12004001016",
+                "description": "Firmware"
+            },
+            {
+                "code": "12001007038",
+                "description": "LAN"
+            },
+            {
+                "code": "12001007017",
+                "description": "DHCP"
+            },
+            {
+                "code": "12001007018",
+                "description": "DNS"
+            },
+            {
+                "code": "12001007022",
+                "description": "Firewall"
+            },
+            {
+                "code": "12001007061",
+                "description": "Routers"
+            },
+            {
+                "code": "12001007073",
+                "description": "UDP"
+            },
+            {
+                "code": "12001007074",
+                "description": "VLAN"
+            },
+            {
+                "code": "12001001020",
+                "description": "Shell"
+            }
+        ],
+        "目前應徵人數": 5,
+        "工作連結": "https://www.104.com.tw/job/920c2"
+    },
+    {
+        "編號": 5,
+        "發布日期": "20260724",
+        "職缺名稱": "AI 應用與軟體產品工程師",
+        "工作內容": "1. 根據管理團隊的商業邏輯與新想法，利用現代 AI 開發工具（如 LLM API）與軟體框架，快速做出可實際操作、展示的軟體功能原型（MVP）。\n2. 協助抗體模擬核心模型的周邊開發。負責撰寫自動化測試與驗證腳本（Scripts），協助研發團隊進行模型的資料處理、數據驗證與效能優化。\n3. 負責或協同開發直覺式的網頁使用者介面（UI/UX），讓非資訊背景的生技客戶或內部科學家能輕鬆操作 AI 模擬工具。\n4. 針對核心模型延伸的應用需求，獨立或協同開發周邊工具、數據視覺化面板，或串接第方平台 API，提升團隊整體的開發效率。\n5. 敏捷迭代與跨團隊溝通，直接管理階層溝通原型概念，並與核心研發團隊對接，將研發成果轉化為可商業化之軟體功能。",
+        "公司名稱": "得勝醫學科技股份有限公司",
+        "產業描述": "生化科技研發業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001002016",
+                "description": "Github"
+            },
+            {
+                "code": "12001002018",
+                "description": "Git"
+            },
+            {
+                "code": "12001006017",
+                "description": "JavaScript"
+            },
+            {
+                "code": "12001006043",
+                "description": "Django"
+            },
+            {
+                "code": "12001006032",
+                "description": "CSS"
+            },
+            {
+                "code": "12001006034",
+                "description": "Node.js"
+            }
+        ],
+        "目前應徵人數": 6,
+        "工作連結": "https://www.104.com.tw/job/92lf8"
+    },
+    {
+        "編號": 6,
+        "發布日期": "20260727",
+        "職缺名稱": "後端工程師",
+        "工作內容": "要職責是負責系統伺服器端的設計、開發、維護與效能優化，確保前端、APP、第\n三方系統能穩定地存取資料與服務\n\n工作內容:\n使用 Python（FastAPI、Flask）開發企業內部管理系統與 API 服務\n設計及維護 MySQL 資料庫架構，進行 SQL 效能優化\n整合 LDAP 與 Active Directory，建置企業權限管理機制\n開發 AI 影像處理與工作流程整合平台（如 Ollama、ComfyUI）\n協助 Linux 伺服器管理與系統維護",
+        "公司名稱": "兔將創意影業股份有限公司",
+        "產業描述": "電影片製作業",
+        "最低薪資": 60000,
+        "最高薪資": 9999999,
+        "學歷要求代碼清單": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001006034",
+                "description": "Node.js"
+            },
+            {
+                "code": "12001001007",
+                "description": "Linux"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001004032",
+                "description": "MySQL"
+            },
+            {
+                "code": "12001004039",
+                "description": "PostgreSQL"
+            }
+        ],
+        "目前應徵人數": 7,
+        "工作連結": "https://www.104.com.tw/job/928j1"
+    },
+    {
+        "編號": 7,
+        "發布日期": "20260706",
+        "職缺名稱": "Junior Machine Learning Engineer",
+        "工作內容": "工作內容:\n1. 開發爬蟲工具並協助公司蒐集資料\n2. 撰寫程序清理影像辨識資料\n3. 開發或管理線上標註工具\n4. 協助開發影像辨識演算法\n5. 協助將算法模組部屬到客戶端，並且依客戶端狀況進行調適\n6. 文件撰寫",
+        "公司名稱": "凸版蓋特資訊股份有限公司",
+        "產業描述": "網際網路相關業",
+        "最低薪資": 60000,
+        "最高薪資": 90000,
+        "學歷要求代碼清單": [
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001001007",
+                "description": "Linux"
+            },
+            {
+                "code": "12001002016",
+                "description": "Github"
+            },
+            {
+                "code": "12001003010",
+                "description": "C++"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001003080",
+                "description": "Go"
+            },
+            {
+                "code": "12001004032",
+                "description": "MySQL"
+            },
+            {
+                "code": "12001004035",
+                "description": "Oracle"
+            },
+            {
+                "code": "12001005022",
+                "description": "hadoop"
+            }
+        ],
+        "目前應徵人數": 6,
+        "工作連結": "https://www.104.com.tw/job/7ddsp"
+    },
+    {
+        "編號": 8,
+        "發布日期": "20260723",
+        "職缺名稱": "LumineOne AI 產品團隊(PG/SA/客戶經理)",
+        "工作內容": "我們正在招募。AI Agent 平台，一起打造 Multi-Agent 未來\n打造整合多家 LLM、LangGraph、多代理（Multi-Agent）架構的 AI Agent 平台\n如果你熱愛挑戰、喜歡做真正有影響力的產品，這裡就是你的舞台\n\n【團隊三個重要招募角色】\n1. 後端工程師 Backend Engineer（PHP / Laravel、Python / FastAPI）\n打造 AI Agent 平台的核心引擎，與全球工程團隊一起開發 LLM、Multi-Agent、LangGraph 的後端架構\n・建置與維護後端 API\n・整合多家大型語言模型（OpenAI / Google / Anthropic）\n・開發 LangGraph / Multi-Agent 相關模組\n・跨部門協作（國內外團隊）\n\n2. 產品成功經理 Product Success Manager\n讓客戶成功，讓 AI 發揮真正價值。\n你會成為客戶導入、成效優化、回饋收集的第一線關鍵角色。\n・協助企業客戶 Onboarding\n・分析 AI 使用狀況，提出優化建議\n・協助客戶解決痛點並提升滿意度\n・把客戶需求轉給產品與工程，形成真正可落地的功能\n\n3. 系統分析師 System Analyst（產品規劃 / SA）\n負責功能規劃、Roadmap 設計、跨部門串聯\n・進行使用者訪談、流程分析\n・撰寫產品規格（API Spec / 流程圖）\n・推動跨部門專案落地\n・規劃 AI Agent 的功能 Roadmap",
+        "公司名稱": "統一資訊股份有限公司",
+        "產業描述": "電腦系統整合服務業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            3,
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003041",
+                "description": "PHP"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001003097",
+                "description": "LLM"
+            }
+        ],
+        "目前應徵人數": 13,
+        "工作連結": "https://www.104.com.tw/job/8wj51"
+    },
+    {
+        "編號": 9,
+        "發布日期": "20260727",
+        "職缺名稱": "AI數據工程師",
+        "工作內容": "1.\t企業數據底座維運： 負責 MS SQL Server 架構設計、預存程序 (Stored Procedures) 撰寫與效能調優，確保財務、營運數據之高可用性與精確度。\n\n2.\t智慧化 ETL 管線建置： 規劃與維護數據流水線（如 Airflow, Prefect 或 Kafka），將結構化資料與非結構化文本進行清洗、轉換與自動化排程。\n\n\n3.\tAI 應用與 RAG 數據工程： 協同開發檢索增強生成 (RAG) 系統，負責將公司規章、建築法規等文本進行分塊 (Chunking) 與向量化 (Embedding) 的數據工程處理。\n\n4.\t數據分析與自動化： 對接商業智慧工具 (Tableau / Power BI) 之後端資料庫優化，並利用 AI 代理 (Agent) 或自動化流（n8n, Dify）提升報表產出效率。",
+        "公司名稱": "太平洋建設股份有限公司",
+        "產業描述": "建築工程業",
+        "最低薪資": 40000,
+        "最高薪資": 60000,
+        "學歷要求代碼清單": [
+            4
+        ],
+        "具體的軟硬體技能要求": [],
+        "目前應徵人數": 5,
+        "工作連結": "https://www.104.com.tw/job/92fva"
+    },
+    {
+        "編號": 10,
+        "發布日期": "20260302",
+        "職缺名稱": "AI工程師",
+        "工作內容": "1  API 軟體串接與系統整合（含第三方平台等）\n2. Python或其他AI程式語言進行程式開發、資料處理與自動化工具設計\n3. LLM（大型語言模型）應用整合，支援系統功能等\n4  AI 與系統開發 設計、及部署機器學習模型等等\n5  AI 工具評估引入等",
+        "公司名稱": "楓橡科技股份有限公司",
+        "產業描述": "網際網路相關業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            3,
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [],
+        "目前應徵人數": 10,
+        "工作連結": "https://www.104.com.tw/job/8yt72"
+    },
+    {
+        "編號": 11,
+        "發布日期": "20260715",
+        "職缺名稱": "Full Stack Engineer",
+        "工作內容": "About the Role:\nWe are building software systems for autonomous vehicles. You will work on safety-critical applications including:\n•Management and Monitoring Server (MMS): Real-time visualization and control of wayside signals and vehicle operations. This is the primary interface for control center operators to monitor and manage the entire transit system.\n•Journey Planning System (JPS): Generates schedules based on capacity requirements, detects potential conflicts between trips, and supports real-time schedule adjustments. This involves complex algorithmic work for scheduling and conflict analysis.\n•Safety Server (SS): Orchestrates autonomous vehicles to execute passenger missions, dynamically controls wayside signals based on vehicle positions, and monitors system health across JPS, signals, and vehicles — triggering fallback procedures when anomalies occur.\nThis role offers the opportunity to work on technology that directly impacts public transportation safety and efficiency.\nResponsibilities:\n•Full Stack Development: Design and develop web applications with Python, FastAPI, and GraphQL on the backend, PostgreSQL as the primary database, and TypeScript/JavaScript with Angular on the frontend. Own features from requirements analysis through implementation and deployment.\n•IoT Integration & Communication: Integrate with IoT devices via MQTT for real-time status collection and remote control. Implement service-to-service communication using WebSocket and RESTful APIs.\n•Testing & Quality Assurance: Write and maintain comprehensive automated tests including backend unit tests (pytest), frontend unit tests (Jest), and end-to-end tests (Playwright). Ensure test coverage and reliability across the stack.\n•Containerization & Deployment: Containerize all services with Docker and publish images to private registries. Provide stable, reproducible environments for cross-team testing and integration.\n•CI/CD & Release: Maintain CI/CD pipelines in Jenkins with Gerrit/Git workflows. Automate the full cycle from code commit through testing, image building, and publishing to registry.\n•Observability & Monitoring: Implement and maintain application monitoring using Grafana, Prometheus, and TimescaleDB. Configure webhook alerts for anomaly detection and support incident investigation.\n•Development Environment: Work in Linux environments on VMware VMs for development, testing, and debugging. Troubleshoot environment and connectivity issues across distributed services.\n•Collaboration: Work closely with team members to execute and deliver features. Track progress and communicate status effectively.\n\nRequirements:\n•3+ years of experience in full stack software development.\n•Proficiency in Python and backend frameworks such as FastAPI.\n•Solid experience with relational databases (PostgreSQL preferred).\n•Strong understanding of RESTful APIs and GraphQL.\n•Experience with WebSocket for real-time communication.\n•Proficiency in JavaScript and TypeScript.\n•Experience with modern frontend frameworks (Angular preferred; React or Vue also acceptable).\n•Proficiency in Linux environments and command-line tools.\n•Hands-on experience with Docker and containerization.\n•Familiarity with Git-based version control workflows (Gerrit experience is a plus).\n•Strong background in unit testing and end-to-end testing.",
+        "公司名稱": "LILEE SYSTEMS_理立系統股份有限公司",
+        "產業描述": "電腦系統整合服務業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            3,
+            4,
+            5
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003045",
+                "description": "Python"
+            }
+        ],
+        "目前應徵人數": 5,
+        "工作連結": "https://www.104.com.tw/job/8y9a7"
+    },
+    {
+        "編號": 12,
+        "發布日期": "20260727",
+        "職缺名稱": "全端工程師LH",
+        "工作內容": "本職務將負責前後端相關開發工作，包含使用 Vue.js 或 React 進行介面設計、功能實作與 API 串接，並協助開發 Python 後端功能(FastAPI 或 Django)。工作內容涵蓋需求討論、系統功能開發與效能優化，需理解 RESTful API 設計與前後端整合流程，具備前端實務能力與至少一項後端框架(FastAPI/Django)開發經驗，並能與團隊協作完成完整產品流程。\n\n必備條件：\n1.熟悉 Python 後端開發，具 FastAPI 或 Django 其一之實務經驗。\n2.具前端開發能力，可使用 Vue.js 或 React 進行介面開發與 API 串接。\n3.理解 RESTful API 設計模式，熟悉前後端整合與資料交換流程。\n4.具備良好除錯能力，能獨立分析問題並提出可行解法。\n5.具有良好溝通與協作能力，能有效與團隊推動需求落實。\n6.具備基本資料庫操作能力(PostgreSQL / MySQL）。\n\n具以下經驗佳：\n1.具 3 年以上軟體開發經驗，熟悉多人協作流程並能操作 Git。\n2.具 AI 或機器學習模型使用/串接經驗(如 PyTorch、TensorFlow、scikit-learn)。",
+        "公司名稱": "中興工程顧問股份有限公司",
+        "產業描述": "建築及工程技術服務業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            4,
+            5
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001004032",
+                "description": "MySQL"
+            },
+            {
+                "code": "12001004039",
+                "description": "PostgreSQL"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001006043",
+                "description": "Django"
+            }
+        ],
+        "目前應徵人數": 5,
+        "工作連結": "https://www.104.com.tw/job/937do"
+    },
+    {
+        "編號": 13,
+        "發布日期": "20260720",
+        "職缺名稱": "資深機器學習 暨 MLOps 平台架構師 (Senior ML / MLOps Platform Engineer)",
+        "工作內容": "我們正在建置一套跨領域、多模態的智慧 AI 與個人化推薦平台生態系。在這裡，你不會只重複做同一種類型的專案，你將負責主導三大核心 AI 領域的落地與架構演進：\n\n1.電腦視覺管線：邊緣端到雲端的高精度幾何對齊與特徵提取。\n2.多通道時序生理訊號管線：穿戴式硬體的高頻雜訊過濾與高精度風險預估。\n3.智慧商城推薦管線：高併發的向量召回與多目標動態平衡排序引擎。\n\n我們重視「架構的優雅度」與「100% 雲端中立（Cloud-Agnostic）的移植能力」。如果你渴望在一個能同時接觸到 CV、訊號處理、推薦系統與尖端 MLOps 的舞台發揮影響力，歡迎加入我們！\n\n1. 核心 AI 演算法研發與多模態特徵工程\n-多模態特徵融合\n-高精度幾何與影像常態化\n-多通道時序訊號去噪與提取\n\n2. 智慧推薦與向量檢索系統架構\n-高效能召回與排序\n-多目標生態過濾閘道\n\n3. 雲端中立的 MLOps 平台與邊緣優化\n-高度可攜性容器設計\n-邊緣端輕量化優化\n-閉環式生命週期監控\n\n4. 嚴格的模型驗證與可解釋性 AI (XAI)\n-驗證設計\n-大模型輔錯機制\n\n## 必備條件 (Requirements - Must Have)\n-實務經驗：5 年以上 機器學習、電腦視覺、時序訊號處理或 MLOps 生產環境落地經驗，具備多專案同時推進與平台化架構思維。\n\n-編程與框架：精通 Python，並能熟練運用 PyTorch / TensorFlow、OpenCV 以及 FastAPI 等後端整合技術。\n\n-容器化與中立架構：極為熟悉 Docker / Kubernetes 生態，理解微服務架構，並有主要雲端平台 ML 服務（如 SageMaker, Azure ML, Vertex AI 等）或地端 GPU 叢集部署經驗。\n\n-模型部署優化：具備 ONNX Runtime 部署經驗，能排查跨平台浮點數精度與環境相依性問題。\n\n-數學與統計基礎：具備扎實的統計學底子，能看懂並實現學術論文中的演算法、統計漂移指標（PSI, KS-Test）與評估矩陣。",
+        "公司名稱": "股感資訊股份有限公司",
+        "產業描述": "網際網路相關業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [],
+        "目前應徵人數": 4,
+        "工作連結": "https://www.104.com.tw/job/93wtw"
+    },
+    {
+        "編號": 14,
+        "發布日期": "20260721",
+        "職缺名稱": "全端工程師",
+        "工作內容": "1. 建立與維護 Booking Copilot 的前端功能（使用 React / TypeScript）\n2. 開發後端 API，串接 ML 預測結果並從企業資料庫取得資料（Python FastAPI）\n3. 撰寫並優化 MS SQL 查詢語句，確保業務資料快速載入\n3. 與資料科學家、業務利害關係人合作，推動 AI 驅動功能落地",
+        "公司名稱": "運達航運股份有限公司",
+        "產業描述": "海運",
+        "最低薪資": 50000,
+        "最高薪資": 52000,
+        "學歷要求代碼清單": [
+            3,
+            4,
+            5
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001004031",
+                "description": "MS SQL"
+            },
+            {
+                "code": "12001002018",
+                "description": "Git"
+            },
+            {
+                "code": "12001004039",
+                "description": "PostgreSQL"
+            },
+            {
+                "code": "12001006017",
+                "description": "JavaScript"
+            },
+            {
+                "code": "12001006036",
+                "description": "ReactJS"
+            }
+        ],
+        "目前應徵人數": 8,
+        "工作連結": "https://www.104.com.tw/job/921v0"
+    },
+    {
+        "編號": 15,
+        "發布日期": "20260721",
+        "職缺名稱": "EdTech (教育科技) 研發工程師",
+        "工作內容": "我們正在尋找一位熱愛技術並樂於分享知識的 Software Engineer 加入 GEMS Academy。您將扮演核心角色，一方面主導內部的數位化轉型，開發高效的管理系統；另一方面，您將引導優秀的高中生進入程式設計的世界。\n\n1. 內部核心系統開發 (Internal System Development)：\n設計並開發專屬的教務管理系統（ERP/CRM），含：課務管理與專案進度追蹤。\n評估並導入 No-Code 工具或 AI 輔助開發流程（如利用 LLM 優化工作流），提升行政效率。\n維護資料庫（Database）安全性與備份機制。\n\n2. 網頁及應用程式應用開發及維護\n\n3. 程式教學與指導 (Programming Instruction)：\n教授 Python 或 Web Development 相關課程（對象主要為國高中生）。\n指導學生進行專案實作。",
+        "公司名稱": "GEMS Academy勤思國際文理_勤思國際有限公司",
+        "產業描述": "補習班",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001002016",
+                "description": "Github"
+            },
+            {
+                "code": "12001002018",
+                "description": "Git"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001006013",
+                "description": "HTML"
+            },
+            {
+                "code": "12001006017",
+                "description": "JavaScript"
+            },
+            {
+                "code": "12001006032",
+                "description": "CSS"
+            },
+            {
+                "code": "12001003097",
+                "description": "LLM"
+            }
+        ],
+        "目前應徵人數": 1,
+        "工作連結": "https://www.104.com.tw/job/8dfmd"
+    },
+    {
+        "編號": 16,
+        "發布日期": "20260717",
+        "職缺名稱": "【AI院】AI 應用研發工程師",
+        "工作內容": "1.數據處理與分析-精通數據清洗、探索、統計分析、特徵工程及資料視覺化技術\n2.具備語音、影像、文字等AI模型實務專案開發經驗\n3.熟悉AI應用整合與微服務部署技術，如MCP跨應用串接、Docker容器化部署、VM虛擬機器管理等\n4.熟悉ElasticSearch搜尋引擎或多模態搜尋技術，並具備大量結構化/非結構化資料管理經驗\n5.後端與API開發-具備 2 年以上Python開發經驗並能應用主流框架，如FastAPI，獨立設計RESTful API\n6.具有Agentic AI 或多代理人架構（如 LangGraph）開發經驗者優",
+        "公司名稱": "資策會_財團法人資訊工業策進會",
+        "產業描述": "電腦軟體服務業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            5
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001001007",
+                "description": "Linux"
+            },
+            {
+                "code": "12001002018",
+                "description": "Git"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            }
+        ],
+        "目前應徵人數": 9,
+        "工作連結": "https://www.104.com.tw/job/91css"
+    },
+    {
+        "編號": 17,
+        "發布日期": "20260721",
+        "職缺名稱": "Proptech/Fintech Python後端工程師/資料科學家",
+        "工作內容": "我們是由一群具有熱誠、豐富產業經驗、有想法的夥伴，所共同組成的高戰鬥力不動產科技（Proptech）平台開發團隊，正在積極地找尋有熱情、有想法的專業人才。只要您是高手或好手，您~ 就是我們需要的合作夥伴，誠摯地邀請您的加入。\n\n此職務內容會針對房地產數據做資料擷取、資料清洗ETL，提供商業分析(BI)、機器學習及視覺化處理等使用，開發設計 API 系統提供前台串接，並供專業經紀人與客戶未來作為評估交易的相關資訊。\n\n【條件要求】\n1. 良好的溝通、學習、Debug、邏輯思考能力\n2. Python、Selenium 網路爬蟲相關經驗及網站常見反爬蟲策略經驗\n3. 熟悉 MySQL / maria DB\n4. 參與過資料視覺化相關專案開發\n5. 使用 Python 及 Django 、 FastAPI經驗\n6. 開發過 API 系統",
+        "公司名稱": "九天資產管理股份有限公司",
+        "產業描述": "不動產經營業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            3,
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001004018",
+                "description": "ETL"
+            }
+        ],
+        "目前應徵人數": 5,
+        "工作連結": "https://www.104.com.tw/job/8tfqn"
+    },
+    {
+        "編號": 18,
+        "發布日期": "20260723",
+        "職缺名稱": "IT工程師",
+        "工作內容": "- 官網與網域管理\n- MT5 / PXM 交易平台維運與串接\n- AWS 雲端環境建置與管理\n- MQL5 腳本開發與維護\n- FastAPI 後端 API 開發\n- React 前端功能開發\n- 資料庫設計、維護與優化\n- 內部系統自行開發與迭代\n- Docker 容器化部署與維運\n- 以 Terraform / OpenTofu 管理基礎設施",
+        "公司名稱": "千益智慧有限公司",
+        "產業描述": "電腦軟體服務業",
+        "最低薪資": 50000,
+        "最高薪資": 9999999,
+        "學歷要求代碼清單": [
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001004032",
+                "description": "MySQL"
+            },
+            {
+                "code": "12001001007",
+                "description": "Linux"
+            },
+            {
+                "code": "12001002021",
+                "description": "Claude"
+            },
+            {
+                "code": "12001004039",
+                "description": "PostgreSQL"
+            },
+            {
+                "code": "12001005023",
+                "description": "AWS"
+            },
+            {
+                "code": "12001002016",
+                "description": "Github"
+            },
+            {
+                "code": "12001003010",
+                "description": "C++"
+            },
+            {
+                "code": "12001005024",
+                "description": "Google Cloud"
+            },
+            {
+                "code": "12001005025",
+                "description": "Kubernetes"
+            },
+            {
+                "code": "12001003093",
+                "description": "Cloud"
+            }
+        ],
+        "目前應徵人數": 10,
+        "工作連結": "https://www.104.com.tw/job/930mk"
+    },
+    {
+        "編號": 19,
+        "發布日期": "20260727",
+        "職缺名稱": "程式設計師(研發部G)",
+        "工作內容": "必備技能\n1.後端語言（任選其一，但務必要熟）\nPython（FastAPI）或 Node.js（Express / NestJS）\n\n2.資料庫管理規劃能力(MySQL一定要會) \nJOIN index 設計、Transaction、Schema、使用Python操作資料庫\n\n3. Git使用觀念\nbranch flow（feature / dev / main）、merge / rebase差異、resolving conflict、submodule、tag /release\n\n4. Docker（以下要能自己跑服務）\nDockerfile撰寫、docker-compose、volume /env，另外要了解container架構（api + db + nginx）\n\n5. API設計能力\nRESTful 設計、request / response 結構清楚 \n\n6.前端基本能力\nJS / HTML / CSS，能 debug API對接問題、對RWD能掌控\n\n加分技能\n1.\tAI / LLM 整合經驗\n有用過 OpenAI、知道prompt、Function calling / JSON schema\n2.有完整專案經驗\nAPI + DB + Docker 、schema 設計、系統流程\n3.設計過RBAC\n做過任務流程（審核/狀態流）、自己deploy過整套系統（Docker）\n4.熟悉Linux常用命令\n懂SSH登入遠端發布...等\n5.資工、資管相關科系畢",
+        "公司名稱": "巨匠電腦股份有限公司(巨匠電腦)(巨匠美語)",
+        "產業描述": "補習班",
+        "最低薪資": 45000,
+        "最高薪資": 9999999,
+        "學歷要求代碼清單": [
+            3,
+            4
+        ],
+        "具體的軟硬體技能要求": [],
+        "目前應徵人數": 8,
+        "工作連結": "https://www.104.com.tw/job/90iei"
+    },
+    {
+        "編號": 20,
+        "發布日期": "20260721",
+        "職缺名稱": "P7-Python資料工程師",
+        "工作內容": "本公司是國內搜尋及語意分析市占率最高的廠商，專注研發非結構資料之數據處理，尋找熟悉Python及物件導向設計的人才加入。工作主要為開發與維運資料產線，搜集語料、資料儲存處理，並提供API服務供下游服務使用。\n\n工作內容如下：\n- 資料搜集程式開發與維護（如爬蟲、API、文件等）\n- 資料處理排程開發與維護\n- 資料後端API服務開發與維護\n\n能力要求：\n- python專案開發經驗：熟悉基本資料結構與design pattern\n- 了解網頁內容生成原理：並能藉由程式擷取其內容，使用beautiful soup、selenium等工具或框架經驗尤佳\n- 關聯式資料庫使用經驗，有使用ORM經驗尤佳\n- 具備開發框架使用經驗，如flask、fastapi、django等\n \n加分項目\n- Celery操作經驗\n- langchain操作經驗\n- 有使用版本控管的經驗",
+        "公司名稱": "意藍資訊股份有限公司",
+        "產業描述": "網際網路相關業",
+        "最低薪資": 35000,
+        "最高薪資": 45000,
+        "學歷要求代碼清單": [
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003045",
+                "description": "Python"
+            }
+        ],
+        "目前應徵人數": 8,
+        "工作連結": "https://www.104.com.tw/job/7csnw"
+    },
+    {
+        "編號": 21,
+        "發布日期": "20260626",
+        "職缺名稱": "Junior Python Backend Engineer",
+        "工作內容": "### 職缺速覽\n\n這是一個給 0–2 年經驗 Python 後端工程師的成長型職位。\n\n你會加入台北南港的新創後端團隊(2–5 人)，一起開發製造業生產排程 SaaS。簡單說，系統會幫工廠決定「下一張工單該排給哪台機器、什麼時候做」。原本人工排程可能要花一個下午，系統不到 10 分鐘算完;如果中途插單，也能在 10 分鐘內重排。\n\n公司成立於 2019 年，系統已經在 20 多家製造業客戶的產線上實際運行，產業包含 SMT、PCB、金屬加工、IC 設計、車用零組件等。這不是 demo，排程人員每天真的會打開來用。\n\n我們是產品公司，不是接案公司。所有客戶用的是同一套系統，客製需求也會收斂回主產品，不會另外開客戶分支。你上線一個功能，受益的是 20 多家工廠，不會專案結案就歸零。\n也因為同一套系統要服務不同產業，你會常常練習一件事：怎麼把單一客戶的需求，整理成大家都能用的功能。\n\n我們不會把 junior 丟去打雜修 bug，也不會讓你一進來就直接面對 production。每個 PR 都有 review，上線有測試與部署流程。新人會從內部工具與非核心服務開始，熟悉之後再逐步往核心模組前進。\n\n如果你已經會寫 API，接下來想理解一個後端系統怎麼被開發、部署、維運，最後交付給真實客戶使用，這裡會有完整的鏈路可以練。\n\n### 工作方式與福利\n\n- 七小時工時：每日實際工時 7 小時(午休另計)，9:30–10:00 彈性上班，17:30–18:00 下班\n- 混合辦公：每週固定 1 天遠端\n- AI 工具額度：每月固定額度自由使用 Claude Code、Codex 等工具，額度絕對夠用。我們比較在意的是你怎麼把 AI 用好，不是問你能不能用\n- 飲料日：每週飲料日\n- 開發設備：提供 MacBook\n- 生日假：生日月享有 1 天生日假\n- 地點：南港軟體園區，捷運站步行約 11 分鐘\n\n### 你會參與的工作\n\n- Python 後端與 API 開發：開發 SaaS 平台功能，包含資料處理、API、排程相關模組與後台工具。你做的功能會出現在客戶排程人員的日常操作裡。不會一開始就要求你獨立扛架構，我們會透過 review 和任務拆解，讓你逐步理解系統設計\n- Docker / AWS / 地端部署實務：系統同時跑在 AWS 雲端，也需要部署到客戶的本地伺服器。你會在帶領下接觸容器化、部署流程、環境設定與監控，累積完整的交付經驗\n- ERP 資料整合與完整產品開發：參與客戶 ERP(SAP、Oracle、鼎新等)的資料同步，也會碰到內部工具、客戶管理、郵件通知、系統監控、客服回報等功能。每個功能都會有人一起討論需求、review 程式碼，讓你累積「把功能做完、上線、被使用」的經驗\n\n### 你的前 90 天\n\n- **第 1 個月**：熟悉產品、開發流程與既有系統，從內部工具與小型任務上手\n- **第 2 個月**：完成第一個可上線的功能，熟悉 API、資料庫與部署流程\n- **第 3 個月**：開始參與較完整的功能開發，逐步接觸雲端與地端部署\n\n### 我們的工程文化\n\n- **Code review 文化**：每個 PR 都有 review 與回饋，你的程式碼不會自己默默上線\n- **技術分享會與讀書會**：定期內部分享，學到的東西有地方可以整理、講出來\n- **完整 onboarding**：有文件、有 roadmap 的新人計畫，上面的 90 天路徑就是實際安排\n\n### 技術環境\n\nPython・Flask / FastAPI・PostgreSQL・Docker・AWS・Linux・Git(gitlab flow)",
+        "公司名稱": "塔台智能網絡股份有限公司",
+        "產業描述": "電腦軟體服務業",
+        "最低薪資": 700000,
+        "最高薪資": 900000,
+        "學歷要求代碼清單": [
+            4,
+            5
+        ],
+        "具體的軟硬體技能要求": [],
+        "目前應徵人數": 18,
+        "工作連結": "https://www.104.com.tw/job/92rcm"
+    },
+    {
+        "編號": 22,
+        "發布日期": "20260306",
+        "職缺名稱": "AB22096 2026校園徵才-AI軟體開發工程師",
+        "工作內容": "1.負責前後端系統與API的設計、開發與維護。\r\n2.規劃與設計資料庫，進行 schema 設計與資料處理。\r\n3.協助系統部署、監控與維運，持續進行效能與穩定性優化。\r\n4.依需求參與 AI 模組整合，將 AI 能力導入既有系統。",
+        "公司名稱": "華碩電腦股份有限公司",
+        "產業描述": "電腦及其週邊設備製造業",
+        "最低薪資": 35000,
+        "最高薪資": 9999999,
+        "學歷要求代碼清單": [
+            4
+        ],
+        "具體的軟硬體技能要求": [],
+        "目前應徵人數": 21,
+        "工作連結": "https://www.104.com.tw/job/8z1os"
+    },
+    {
+        "編號": 23,
+        "發布日期": "20260721",
+        "職缺名稱": "P10-Python應用工程師",
+        "工作內容": "我們是國內領先的雲端智能數據分析公司，專注於AI 及數據應用技術，誠摯邀請對智能數據 (Data Intelligence) 充滿熱情的你，一同開拓未來！\n\n我們正在尋找具備實務經驗與獨立問題解決能力的 Python 工程師加入團隊。\n\n我們理解並接受團隊成員善用各種AI技術工具提升開發效率，\n但更重視你是否具備以下能力：\n1、能主動透過閱讀技術文件或原始碼理解技術細節並且實作。\n2、能清楚解釋自己的開發思路與實務解決方案，而非單純依賴 AI 工具的建議。\n3、使用工具同時，保持主動思考與獨立判斷能力，能辨別解決方案的合理性與潛在問題。 \n\n如果你擅長將 AI 工具視為輔助，但仍能自主學習、思考與問題解決，\n我們誠摯歡迎你加入團隊。\n\n工作內容：\n系統與 API 開發：\n- 設計、開發與維護 RESTful API 與後端服務\n- 撰寫模組化且可維護的程式碼，確保系統穩定運作\n資料處理與流程整合：\n- 處理與儲存各類結構化、非結構化資料\n- 開發有效率的資料存取與檢索流程，滿足前端及第三方系統的整合需求。\n技術研究與嘗試\n- 與AI團隊合作，開發整合生成式AI模型（如向量資料庫、LLM 等）的實務應用。\n\n必備技能\n1、熟練 Python，具備紮實的程式架構設計與實務開發經驗。\n2、熟悉至少一種 Python 後端框架（FastAPI、Flask、Django），能獨立設計並實作 RESTful API。\n3、具備實際處理資料與設計資料庫 schema 的經驗，能清楚描述你的解決方案。\n4、熟悉 Git 版本控制，有良好的團隊協作與溝通能力。\n\n加分條件\n1、對生成式 AI、LLM、LangChain 等技術有基礎認識，能具體說明曾參與的專案或應用場景。\n2、具備向量資料庫（如 FAISS、Milvus、Pinecone）的應用實務經驗。\n3、有 Docker 開發與部署經驗，熟悉容器化環境部署。\n\n同時，我們將提供：\n★完善的專業技術資源與發展支援\n★定期技術分享與跨部門協作機會\n★透明的職涯發展與晉升管道\n\n準備好迎接 AI 時代的挑戰了嗎？歡迎投遞履歷，與我們一起成長！",
+        "公司名稱": "意藍資訊股份有限公司",
+        "產業描述": "網際網路相關業",
+        "最低薪資": 40000,
+        "最高薪資": 55000,
+        "學歷要求代碼清單": [
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003045",
+                "description": "Python"
+            }
+        ],
+        "目前應徵人數": 9,
+        "工作連結": "https://www.104.com.tw/job/8osoz"
+    },
+    {
+        "編號": 24,
+        "發布日期": "20260515",
+        "職缺名稱": "AI 程式開發工程師-台北",
+        "工作內容": "我們正在尋找熱愛人工智慧與醫療資訊系統開發的人才，加入智慧醫療研發團隊。\n本職位將參與醫療影像、臨床資料分析、病歷系統自動化、決策輔助模型等多項專案，\n與臨床醫師及資訊團隊協作，將 AI 技術落地應用於真實醫療場域。\n\n主要工作內容\n1.\tAI 模型研發與部署\n-\t深度學習 / 機器學習模型之設計、訓練、評估與最佳化\n-\t醫療影像辨識（如 X-ray、CT、MRI、超音波）與時序生理資料分析\n-\t病歷、檢驗數據、監測資料等結構化／非結構化資料的特徵工程與預測模型建立\n2.\t系統整合與應用開發\n-\t將 AI 模型整合至醫療資訊系統（HIS、LIS、PACS、EMR、ER Dashboard）\n-\t建立資料處理、標註、ETL 與資料庫（PostgreSQL / TimescaleDB / MongoDB）流程\n-\t參與 Web / API / 微服務開發，支援醫院臨床端應用\n3.\t智慧醫療研究與新技術探索\n-\t與臨床醫師合作進行 AI 輔助診斷與決策支持研究\n-\t探索 NLP、RAG、大語言模型（LLM）在醫療知識輔助與文件生成的應用\n-\t撰寫與發表技術文件、研究報告或論文\n\n必備知識與技能\n•\t熟悉 Python / PyTorch / TensorFlow / scikit-learn 等 AI 框架\n•\t具資料清理、特徵工程、模型訓練與推論部署經驗\n•\t熟悉 API 開發（FastAPI / Flask / Node.js）\n•\t熟悉 SQL / NoSQL 資料庫操作（PostgreSQL、MongoDB）\n•\t具備 Docker / Docker Compose / Git 等版本與環境管理經驗\n•\t了解 Linux 環境部署與自動化流程（Bash / Cron / CI/CD）\n\n加分條件（具備任一項佳）\n•\t有醫療資訊系統（HIS / LIS / EMR / PACS / IoMT）開發經驗\n•\t熟悉 FHIR / HL7 / DICOM / CDA 等醫療資料標準\n•\t具醫療AI 專案經驗（如影像判讀、生命訊號分析、臨床決策支持）\n•\t熟悉前端框架（Vue.js / React）與資料視覺化（ECharts / Plotly）\n•\t有 LLM / LangChain / LlamaIndex / RAG 系統開發經驗\n•\t熟悉 Azure / AWS / GCP 等雲端部署環境",
+        "公司名稱": "達宣智慧股份有限公司",
+        "產業描述": "醫療器材製造業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001003086",
+                "description": "PyTorch"
+            },
+            {
+                "code": "12001003087",
+                "description": "tensorflow"
+            },
+            {
+                "code": "12001003090",
+                "description": "scikit-learn"
+            },
+            {
+                "code": "12001004039",
+                "description": "PostgreSQL"
+            },
+            {
+                "code": "12001005023",
+                "description": "AWS"
+            },
+            {
+                "code": "12001006034",
+                "description": "Node.js"
+            },
+            {
+                "code": "12001003100",
+                "description": "Microsoft Azure"
+            },
+            {
+                "code": "12001003097",
+                "description": "LLM"
+            }
+        ],
+        "目前應徵人數": 10,
+        "工作連結": "https://www.104.com.tw/job/8vs4k"
+    },
+    {
+        "編號": 25,
+        "發布日期": "20260722",
+        "職缺名稱": "【進金生國際-數位化管理中心】後端工程師",
+        "工作內容": "協助開發能源管理系統(EMS)\n技術生態我們使用的技術包含 Python FastAPI、Linux(Ubuntu)、Docker Compose、AWS、GCP。\n\n工作內容\n1.開發、維護與優化FastAPI後端API \n2.ORM SQLALCHEMY 2.0撰寫\n3.負責Docker Compose部署與維護。\n4.與前端工程師合作，確保API設計與需求符合產品目標。",
+        "公司名稱": "進金生國際股份有限公司",
+        "產業描述": "光電產業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            3,
+            4,
+            5
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001004032",
+                "description": "MySQL"
+            },
+            {
+                "code": "12001001007",
+                "description": "Linux"
+            },
+            {
+                "code": "12001007026",
+                "description": "HTTP"
+            },
+            {
+                "code": "12001002018",
+                "description": "Git"
+            }
+        ],
+        "目前應徵人數": 2,
+        "工作連結": "https://www.104.com.tw/job/91f3i"
+    },
+    {
+        "編號": 26,
+        "發布日期": "20260721",
+        "職缺名稱": "AI 解決方案工程師",
+        "工作內容": "我們正在尋找一位具備 AI 應用開發、系統整合與需求分析能力的 AI 解決方案工程師，加入團隊共同打造智能資安顧問平台與相關 AI 應用解決方案。此職位將參與從需求訪談、系統分析、AI 架構設計，到模型整合、部署與優化的完整流程，協助將 AI 技術實際導入企業應用場景，提升產品智能化與自動化能力。\n\n｜工作內容｜\n. 系統分析與設計，偶爾到客戶場域介紹解決方案與需求訪談，將使用者回饋轉化為功能優化與技術改進方向\n. 開發 LLM 應用架構（包含 Prompt Engineering、RAG、語意搜尋 等），評估並建構資料處理流程（清理、標註、測試框架）\n. 負責 AI 模組與產品系統的 API 串接與應用整合，串接及整合外部 AI 模型與工具（如 Weaviate、LangChain、CrewAI、Haystack）\n. 參與模型部署、自動化測試、效能監控\n. Python Playbook 開發\n. 依照專案規劃，共同討論並評估任務時程\n. 技術情境應用、所學知識整理\n. 執行主管交辦事項\n\n｜能力要求｜\n. 熟悉 Python 與生態系工具（Transformers、LangChain、Weaviate、FastAPI 等）\n. 熟悉 LLM 實作經驗（RAG、微調、語意搜尋、Prompt Engineering）\n. 善用 AI 工具（如 ChatGPT、Claude、Gemini、Copilot 等）輔助需求分析、程式撰寫、文件產出與測試自動化\n. 具備 Web API 應用開發經驗\n. 具備資料庫設計經驗\n. 能設計並實作整體 AI 應用從資料處理、模型串接到前端呈現的完整流程\n\n｜加分項目｜\n. 提供個人作品集\n. 熟悉 Agentic AI、生產力工具整合（n8n、Zapier 等）\n. 曾參與資料標註、模型訓練或調校流程\n. 曾串接 Nessus 弱點掃描工具、SNMP Ping、網路流量資料蒐集\n. 曾應用於網路與資訊安全等情境\n\n｜年終獎金｜\n. 依工作績效至少 1~2 個月，服務未滿 1 年者，按實際在職月數比例覈實計算\n\n歡迎 . . . . . .\n-  對程式開發有熱誠，本科系為主\n-  樂於學習、敢挑戰、邏輯能力強\n-  能夠接受領導，且擅長團隊合作\n　　　　　　　　　　　　的你！",
+        "公司名稱": "安特庫資訊科技有限公司",
+        "產業描述": "電腦軟體服務業",
+        "最低薪資": 50000,
+        "最高薪資": 80000,
+        "學歷要求代碼清單": [
+            3,
+            4,
+            5
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001002016",
+                "description": "Github"
+            },
+            {
+                "code": "12001002018",
+                "description": "Git"
+            },
+            {
+                "code": "12001003006",
+                "description": "ASP.NET"
+            },
+            {
+                "code": "12001003009",
+                "description": "C#"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001004031",
+                "description": "MS SQL"
+            },
+            {
+                "code": "12001007030",
+                "description": "IIS"
+            },
+            {
+                "code": "12001008003",
+                "description": "Excel"
+            },
+            {
+                "code": "12001008012",
+                "description": "PowerPoint"
+            },
+            {
+                "code": "12001008016",
+                "description": "Word"
+            },
+            {
+                "code": "12001003097",
+                "description": "LLM"
+            },
+            {
+                "code": "12001003099",
+                "description": "Prompt"
+            },
+            {
+                "code": "12001003088",
+                "description": "NLP"
+            }
+        ],
+        "目前應徵人數": 11,
+        "工作連結": "https://www.104.com.tw/job/8zqql"
+    },
+    {
+        "編號": 27,
+        "發布日期": "20260722",
+        "職缺名稱": "【健康台灣深耕計畫】醫療AI工程師（範疇三-數位醫療中心）",
+        "工作內容": "【職務說明】\n團隊規模小、運作上接近新創、管理結構扁平，一個人會橫跨多種角色。一般從資料端入手，隨著上手逐步往分析與模型延伸。\n\n資料工程——資料蒐集、清理、前處理、pipeline 建置。\n資料分析——特徵工程、數理統計分析、跟臨床問題對接。\nAI 模型研發——模型訓練與調校、LLM 應用開發，並將模型實際接到臨床場景落地\n\n【技術要求】\n熟悉 Python 語法與其相關套件：Numpy、Pytorch、HuggingFace等等。\n熟悉機器學習與深度學習演算法以及工程應用（李宏毅老師的所有線上課程內容為基線）\n對其他軟體（Linux、API、資料庫設計）與硬體（GPU 運作原理）皆有初步了解。\n具有工程師基本素養：會看錯誤訊息與工程文件、能夠清楚有效溝通、對技術細節有要求且掌握度高、失誤切勿避重就輕。\n\n【加分項目】\n熟悉以下任何經典模型和演算法：ResNet、UNet、VAE、YOLO、DETR、LSTM、Transformer、BERT、LLAMA、CLIP、LoRA、GPT\n有以下任何 Python 套件開發的相關經驗：FastAPI、Streamlit、OpenCV\n熟悉 R 語言\n\n【面試流程】\n第一階段：\n1.經歷介紹與問答\n2.Python 與 AI 技術能力測驗\n3.工作內容與環境問答\n\n第二階段：技術主任面試\n\n【適合】\n有能力但尚無經驗\n明確想做醫療 AI 領域、想碰真實臨床資料\n規劃面向學術／PhD\n生活平衡的追求者，工作內容扎實但又能準時下班\n喜歡多樣專案、跨領域\n重視類公部門穩定性\n\n【待遇】\n年薪範圍：567k ~ 675k TWD\n聘僱方式：專案研究助理或者正式民聘人員\n學校（國防醫學大學）與醫院（三軍總醫院）福利\n\n【工作福利】\n三總店家 9 折優惠，美食街、便利商店、藥局等。\n三總看診優惠。\n休假優於勞基法。\n每月部門聚餐、每週羽毛球活動。\n健身房、游泳池。\n\n【三軍總醫院數位醫療中心致力營造「以技術驅動創新」的環境，我們尊重技術專業主權，賦予研發團隊充足的空間深究底層架構與技術原理。您將與醫療專家共創，並在具備實證精神的環境中，主導具影響力的醫療AI專案。】",
+        "公司名稱": "三軍總醫院附設民眾診療服務處_醫務企劃管理部",
+        "產業描述": "醫院",
+        "最低薪資": 567000,
+        "最高薪資": 675000,
+        "學歷要求代碼清單": [
+            4
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003086",
+                "description": "PyTorch"
+            },
+            {
+                "code": "12001003097",
+                "description": "LLM"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            }
+        ],
+        "目前應徵人數": 6,
+        "工作連結": "https://www.104.com.tw/job/8yl9i"
+    },
+    {
+        "編號": 28,
+        "發布日期": "20260718",
+        "職缺名稱": "[HQ - Taipei] Senior Backend Product Engineer, AI-Enabled",
+        "工作內容": "1. About the Company\n\nTsaitung Agriculture（菜蟲農食）以「資料驅動 × 供應鏈 AI」為核心，連結產地與餐飲市場，提供即時報價、智慧備貨與永續物流，致力用科技重新定義台灣農產運銷及農食生態。\n\n2. 職位期待 | Expectations\n你將擔任後端服務 Owner（Service Owner），與 Product Builder（問題/成果 Owner）共同把供應鏈流程產品化：從需求澄清、架構設計、交付上線，到線上可用性、成本與風險治理，全生命週期負責（Build & Run）。這類端到端 ownership 在頂尖科技公司常以「You build it, you run it」描述其責任邊界。\n\n我們追求高速交付，但不以「時間口號」取代工程紀律：\n- 48 小時：交付可上線的 vertical slice（具 feature flag / rollback / 基本觀測），用來驗證假設與收集真實數據。\n- 1–2 週：完成 production hardening（測試門檻、SLO/告警、資料正確性、資安與成本護欄），確保可持續迭代。SLO / error budget 會成為「速度 vs 穩定」的共同語言。\n- AI 工具（如 Claude Code/ Codex）被視為工程流程的加速器：你需要把 AI 融入規格、測試、實作、審查、回歸與文件自動化，但交付品質、可審查性與風險責任仍由工程團隊承擔。\n\n3. 你將做什麼？ What you will do?\n\nA. 產品能力交付（Product Delivery Ownership）\n- 定義： 核心領域模型與服務邊界（如：報價、下單、備貨、對帳、權限、稽核），建立可演進的 API 契約與版本策略\n- 交付： 可在生產環境運行的 API / background jobs / event-driven flows，確保交易正確性、冪等性與資料一致性\n- 切分： 可驗證的 vertical slices，以最小成本快速驗證商業假設，並把學到的結果回饋產品路線\n\nB. 可用性與可觀測（Reliability & Observability Ownership）\n\n- 建立 SLI/SLO、告警策略、runbook 與事件復盤機制，以 error budget 管理穩定性與發布節奏\n- 內建 OpenTelemetry traces/metrics/logs，追蹤延遲、錯誤率、吞吐、關鍵流程成功率與成本訊號\n- 改善 軟體交付效能，以 DORA 指標同時約束「速度 × 穩定」（部署頻率、變更前置時間、變更失敗率、復原時間）\n\nC. 交付工程化（Delivery Engineering）\n\n- 打造 可重複的 CI/CD 與發布策略（feature flags、canary、快速回滾、資料遷移策略），降低「上線成本」\n- 自動化 單元/整合/回歸/負載/安全測試，並將 AI 生成的測試納入 pipeline（可審查、可維護、覆蓋關鍵路徑）\n\nD. 安全與成本護欄（Security & FinOps Guardrails）\n\n- 落實 Secure-by-design，對齊 OWASP Top 10（特別是存取控制、注入、加密失敗、不安全設計、設定錯誤、供應鏈元件風險）\n- 建立 雲成本可視化與治理機制（FinOps 基礎）：讓每次迭代可量化「成本→價值」，避免雲支出失控\n\nE. 與 Product Builder 的協作界面（Collaboration Interface）\n- 共定義 問題、成功指標（outcome）、實驗設計與驗證節奏；避免只交付 output，而忽略成果責任\n- 把不完整需求變可交付：把情境→假設→規格→測試→觀測→迭代，形成可追蹤的決策鏈與知識資產\n\n4. Job Specific Qualifications\n必備（Must-have）\n\n- 具備 Python 後端 production 經驗（FastAPI / Django REST 其一或等同），熟悉 async I/O、型別/靜態檢查與可測試架構\n- 具備「服務 owner」經驗：能獨立完成設計→上線→觀測→故障處理→復盤→預防\n- 熟悉 RDBMS（交易一致性/索引/查詢效能）與事件/任務處理（queue/job）等常見後端模式\n- 能建立 CI/CD、測試門檻與發布策略；理解並能實作回滾與資料遷移安全\n- 能設計 SLI/SLO、告警與 runbook；具可觀測性實作經驗（OTel 或同級）\n- 熟悉常見 Web/服務端風險並可在設計期防堵\n\n加分（Nice-to-have）\n- LLM/AI 能力在 production 的落地經驗（RAG、eval、prompt versioning、資料界線與審計）\n- IaC（Terraform）、Kubernetes、雲端架構治理與成本優化（FinOps）\n- 供應鏈/交易/定價/對帳等 domain 的系統經驗\n\n\n5. General Personalities\n- 強 ownership、能承擔線上責任，重視可觀測、可回溯與可復原\n- 以數據與指標溝通，能把技術取捨翻譯成營運/業務可理解的成本、風險與收益\n- 偏好高槓桿工作法：自動化、可重用能力、清晰文件與工程治理\n- 對台灣農業與供應鏈議題有好奇心與投入（加分，不作為唯一評估）\n\n\n『加入菜蟲團隊，讓我們一起創新台灣農業！』\nJoin our Tsaitung family. We will be transforming the definition of Taiwan’s agriculture.",
+        "公司名稱": "菜蟲農食股份有限公司",
+        "產業描述": "農／畜／水產品零售業",
+        "最低薪資": 60000,
+        "最高薪資": 150000,
+        "學歷要求代碼清單": [
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001001007",
+                "description": "Linux"
+            },
+            {
+                "code": "12001002016",
+                "description": "Github"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001004032",
+                "description": "MySQL"
+            },
+            {
+                "code": "12001006013",
+                "description": "HTML"
+            },
+            {
+                "code": "12001008030",
+                "description": "ChatGPT"
+            },
+            {
+                "code": "12001003097",
+                "description": "LLM"
+            },
+            {
+                "code": "12001003093",
+                "description": "Cloud"
+            },
+            {
+                "code": "12001003099",
+                "description": "Prompt"
+            }
+        ],
+        "目前應徵人數": 2,
+        "工作連結": "https://www.104.com.tw/job/7i6if"
+    },
+    {
+        "編號": 29,
+        "發布日期": "20260721",
+        "職缺名稱": "【前瞻研究籌獲中心】系統後端工程師(台北)",
+        "工作內容": "1.\t協助概念驗證程式開發、後端服務建置及產品功能落地，支援不實資訊、網路詐騙、深偽影音等相關應用系統之開發與維運。\n2.\t建構高效、可擴展且穩定之後端服務，開發與串接 API、AI 模型推論服務及資料處理流程，並與前端、資料及產品團隊協作完成系統整合。\n3.\t依產品與資料需求研究並開發自動化資料蒐集工具，完成資料擷取、清洗、去重、欄位標準化與結構化，並將結果穩定寫入資料庫或資料儲存環境。\n4.\t解析目標網站與資料管道，包含 HTML、API 及動態渲染頁面，制定爬取規格、更新頻率、資料欄位、驗證規則與抓取策略，以提升資料完整度、正確性與擷取效率。\n5.\t建置可維運之爬蟲工作流與監控機制，包含排程、自動化部署、日誌紀錄、指標蒐集、異常告警及問題排除，並支援跨專案資料交付與技術文件撰寫。\n\n\n\n工作經驗：\n工作經驗不拘，無經驗可，具資訊相關工作經驗尤佳\n\n專業能力：\n1.具備 Python、Golang、Node.js 等後端程式語言開發經驗，並熟悉 Flask、FastAPI、Gin、Express 等至少一項後端開發框架。\n2. 具備 RESTful API 設計、API 文件撰寫、版本控制 Git 使用經驗，並了解 HTTP、TCP、JWT 認證、API Gateway、使用者權限管理及基本資訊安全概念。\n3. 具備自動化資料蒐集工具開發經驗，熟悉至少一種爬蟲常用語言，能依資料需求獨立完成資料擷取、清洗、結構化與來源追溯。\n4. 具備網頁機制與資料管道解析經驗，熟悉 JavaScript、DOM、Network、Cookie、Session、Token 等機制，並了解常見反爬限制及因應方式。\n5. 具備爬蟲維運與資料交付經驗，能設計重試退避、斷點續爬、併發控制、排程監控、異常偵測及資料寫入流程，具 Cloudflare 對抗、海外網站蒐集或觀測工具使用經驗尤佳。",
+        "公司名稱": "國家資通安全研究院",
+        "產業描述": "其他專業／科學及技術業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [],
+        "目前應徵人數": 7,
+        "工作連結": "https://www.104.com.tw/job/8j2jg"
+    },
+    {
+        "編號": 30,
+        "發布日期": "20260610",
+        "職缺名稱": "LLM 語言模型開發工程師",
+        "工作內容": "針對 智慧停車 / 智慧門禁 / 機器人 / 自走車 等領域 開發語言模型相關算法及系統\n\n\n【必要條件】\n\n熟悉 Python\n\n具備 API / 後端服務開發經驗（FastAPI、Flask、Node.js 皆可）\n\n熟悉 Linux 環境操作\n\n對大型語言模型（LLM）應用有實際經驗或高度興趣\n\n具備系統整合與問題分析能力\n\n\n加分條件】\n\n有使用或部署過以下技術之一：\n\nLLaMA / Qwen / Mistral / OpenAI API\n\nLangChain、LlamaIndex、RAG 架構\n\n向量資料庫（FAISS、Milvus、Qdrant）\n\n具備 Docker / GPU / CUDA / 推論優化經驗\n\n曾參與智慧客服、語音助理、AI Agent、Kiosk 或 IoT 專案\n\n熟悉 Linux Server、API 架構設計",
+        "公司名稱": "阿米巴科技股份有限公司",
+        "產業描述": "電腦軟體服務業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001001007",
+                "description": "Linux"
+            },
+            {
+                "code": "12001003010",
+                "description": "C++"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001003086",
+                "description": "PyTorch"
+            },
+            {
+                "code": "12001003088",
+                "description": "NLP"
+            },
+            {
+                "code": "12001003097",
+                "description": "LLM"
+            },
+            {
+                "code": "12002001045",
+                "description": "Unity"
+            },
+            {
+                "code": "12001002018",
+                "description": "Git"
+            }
+        ],
+        "目前應徵人數": 8,
+        "工作連結": "https://www.104.com.tw/job/8wz60"
+    },
+    {
+        "編號": 31,
+        "發布日期": "20260721",
+        "職缺名稱": "I105 Python Web工程師(可遠端工作)",
+        "工作內容": "【為什麼要加入台灣大哥大 IT 攻城精英團隊】\n1.我們有穩定的福利制度，也有新創公司般的工作挑戰\n2.我們致力打造一起學習、正向鼓勵回饋的工作環境\n3.我們有體貼的居家上班制度\n4.我們不是傳統的電信公司!正加速往區域級科技電信集團目標大步邁進\n5.我們能讓你從「攻城師」升級為「攻城精英」，這裡絕對是個讓你可以升級武器、切磋技能、激發潛能的難得機會\n6.我們還有一位跨領域身經百戰、兼具感性與知性、熱愛分享的超強 CIO 隊長！\n\n【我們喜歡什麼樣的人】\n1.具備團隊合作精神的 team player\n2.優異的溝通及表達能力\n3.開創性思考的能力\n4.極端正面的工作態度、積極進取\n5.具備優異的技術專案規劃、統籌與實作能力\n6.對新興技術展現優異的理解能力及應用思維\n工作不是人生的全部，但是一份精彩的工作會豐富成就你更好的人生\n請給自己也給我們一個機會，加入我們一同持續精進IT專業技術，改寫自己的人生與改寫世界，讓我們一起變得更好，歡迎登艦！\n\n【工作內容】\n1. Python Web Application開發(Flask + jQuery單體架構 或 FastAPI + ReactJS前後端分離)\n2. 網路爬蟲程式開發\n3. 無限可能的多元領域 : 科技新創服務 / 加值服務 / 通路營運 / 虛擬通路 / 企業創新服務\n\n【必備技能】\n1. Python Web開發能力(Flask or FastAPI尤佳，Django經驗也可)\n2. 有開發前端經驗如jQuery或JS等經驗\n3. 網路爬蟲程式開發\n\n【加分條件】\n1. ReactJS 經驗尤佳\n2. GCP/ AWS / K8S 經驗尤佳\n3. Java Web Application開發經驗尤佳\n4. 具備英文聽/說/讀/寫基本能力，有多益(TOEIC)聽讀550分以上尤佳\n\n\n【薪資待遇】月薪依能力與經歷核敘；若績效達平均水準者，年薪約81~108萬，績效優者年薪將更高。",
+        "公司名稱": "台灣大哥大股份有限公司",
+        "產業描述": "電信相關業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003045",
+                "description": "Python"
+            }
+        ],
+        "目前應徵人數": 19,
+        "工作連結": "https://www.104.com.tw/job/8i0ux"
+    },
+    {
+        "編號": 32,
+        "發布日期": "20260721",
+        "職缺名稱": "【前瞻研究籌獲中心】資料工程師(台北)",
+        "工作內容": "1.協助概念驗證程式開發、後端服務建置及產品功能落地，支援不實資訊、網路詐騙、深偽影音等相關應用系統之開發與維運。\n2.建構高效、可擴展且穩定之後端服務，開發與串接 API、AI 模型推論服務及資料處理流程，並與前端、資料及產品團隊協作完成系統整合。\n3.規劃、建置與維護專案所需資料庫架構，支援關聯式資料庫、NoSQL 資料庫及向量資料庫等資料儲存環境，確保資料存取穩定、擴充彈性與系統效能。\n4.依產品、資料分析及系統服務需求，進行資料表設計、索引規劃、查詢效能優化、資料清理轉換、備份還原及權限控管，提升資料可用性與維運品質。\n5.與後端、爬蟲、資料分析及前端團隊協作，建立資料寫入、資料交換、資料品質檢核及資料服務介接流程，並撰寫資料庫設計、維運及交付相關文件。\n\n\n工作經驗：\n具資訊相關工作經驗尤佳(無經驗可)\n\n專業能力：\n1.具備 Python、Golang、Node.js 等後端程式語言開發經驗，並熟悉 Flask、FastAPI、Gin、Express 等至少一項後端開發框架。\n2.具備 RESTful API 設計、API 文件撰寫、版本控制 Git 使用經驗，並了解 HTTP、TCP、JWT 認證、API Gateway、使用者權限管理及基本資訊安全概念。\n3.具備資料庫設計、建置與維運經驗，熟悉 PostgreSQL 等關聯式資料庫，並具 MongoDB 或其他 NoSQL 資料庫操作經驗。\n4.具備資料模型設計、索引規劃、SQL 查詢優化、資料備份還原、資料權限控管及資料品質檢核經驗，能支援系統穩定運作與資料治理需求。\n5.具備資料服務整合與後端系統介接經驗，熟悉資料交換流程、API 資料存取、資料管線維運，具 Redis、Kafka、Celery、向量資料庫或語意搜尋技術經驗尤佳。",
+        "公司名稱": "國家資通安全研究院",
+        "產業描述": "其他專業／科學及技術業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [],
+        "目前應徵人數": 7,
+        "工作連結": "https://www.104.com.tw/job/8rkmf"
+    },
+    {
+        "編號": 33,
+        "發布日期": "20260721",
+        "職缺名稱": "新鮮人徵才計畫-資訊類",
+        "工作內容": "台灣大哥大針對【新鮮人】擴大招募，邀請您加入台灣大哥大，我們尋找對於程式開發/資料庫管理/雲端平台服務有興趣的你/妳：\n讓生活帶來便利與改變，為人們打開全新的思維與視野。\n提供客戶優質的使用體驗，一起創造更多的能所不能。\n\n若欲應徵特定職缺請於應徵時說明，或直接於工作機會列表就該職缺進行投遞；若無指定則由HR協助派送\n\n\n一、【Java全端軟體工程師】\n\n1.參與系統需求開發設計、架構規劃與專案執行\n2.涵蓋多元領域：新創服務/加值服務/通路營運/虛擬通路/客服/電商/企業創新整合等\n\n二、【Python Web工程師】\n\n1.全端程式開發，學習新技術並落地\n2.依規格規劃並開發功能：資料庫架構、API、雲端服務整合、串接第三方系統\n\n三、【 雲端工程師】\n\n1.規劃/設計公有或私有雲架構，打造穩定可擴展的雲端環境\n2.強化雲端資安防護機制\n3.推動雲端成本治理與資源優化\n4.評估 SaaS 解決方案並提出導入/應用建議\n5.擔任重大專案 SRE，確保系統穩定與可靠性\n\n四、【科技服務管理暨維運工程師】\n\n1.提升服務系統可用性/擴展性/效能，建置監控與告警\n2.實作 CI/CD、自動化部署與異常修復\n3.重大事件處理、根因分析（RCA）、容量規劃\n4.日常維運：監控、排程、巡檢、Log 追蹤除錯、配合變更調整\n\n五、【.Net工程師】\n\n1.系統需求架構規劃、設計、開發，提升穩定性/效能/使用體驗\n2.後端（ASP.NET MVC / ASP.NET Core）與 Web API / RESTful API 開發\n3.SQL 資料庫查詢、效能調校、資料建模\n4.依內外部需求提供技術規劃與分析洞察\n\n\n【薪資待遇】月薪面議，依能力與經歷核敘；若績效達平均水準者，年薪約77~95萬，績效優者年薪將更高。",
+        "公司名稱": "台灣大哥大股份有限公司",
+        "產業描述": "電信相關業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [],
+        "目前應徵人數": 11,
+        "工作連結": "https://www.104.com.tw/job/7lmd9"
+    },
+    {
+        "編號": 34,
+        "發布日期": "20260720",
+        "職缺名稱": "軟體工程師",
+        "工作內容": "•\t使用 Python、TypeScript / JavaScript 開發與維護公司系統及產品功能。\n•\t開發後端 API、前端介面、內部工具與系統整合功能。\n•\t參與需求討論、系統設計、功能開發、測試與部署。\n•\t使用 Docker / Docker Compose 建立開發、測試或部署環境。\n•\t協助排查系統、網路、API、資料庫或服務串接問題。\n•\t參與 Code Review，維持團隊程式碼品質。\n•\t使用 AI Coding 工具輔助開發、重構、測試與文件撰寫。\n•\t審查 AI 產出的程式碼，確認其品質、正確性、安全性與可維護性。",
+        "公司名稱": "嘟嘟房_寶盛國際股份有限公司",
+        "產業描述": "停車場業",
+        "最低薪資": 52000,
+        "最高薪資": 84000,
+        "學歷要求代碼清單": [
+            3,
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001006017",
+                "description": "JavaScript"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001007026",
+                "description": "HTTP"
+            },
+            {
+                "code": "12001007071",
+                "description": "TCP/IP"
+            },
+            {
+                "code": "12001007018",
+                "description": "DNS"
+            },
+            {
+                "code": "12001004032",
+                "description": "MySQL"
+            },
+            {
+                "code": "12001004039",
+                "description": "PostgreSQL"
+            },
+            {
+                "code": "12001004031",
+                "description": "MS SQL"
+            },
+            {
+                "code": "12001005025",
+                "description": "Kubernetes"
+            }
+        ],
+        "目前應徵人數": 12,
+        "工作連結": "https://www.104.com.tw/job/9347l"
+    },
+    {
+        "編號": 35,
+        "發布日期": "20260724",
+        "職缺名稱": "【H001】Python 後端開發工程師（AI）",
+        "工作內容": "【工作內容】\n1.依AI Agent規劃架構進行開發\n\n【具備條件】\n1. 3年以上 Python 開發經驗\n2. 熟悉 FastAPI 和 Pydantic\n3. 有 CI/CD 佈署 docker 經驗\n4. 會使用或願意學習 google ADK, Nemo Guardrails\n\n\n【在這裡你可以】\n● 參與銀行系統專案，成為進入金融業的絕佳跳板\n● 專注技術、工作生活平衡，擁有穩定長期的專案合作環境",
+        "公司名稱": "一騰資訊服務股份有限公司",
+        "產業描述": "電腦軟體服務業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            3,
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001004031",
+                "description": "MS SQL"
+            },
+            {
+                "code": "12001004032",
+                "description": "MySQL"
+            }
+        ],
+        "目前應徵人數": 7,
+        "工作連結": "https://www.104.com.tw/job/8zflw"
+    },
+    {
+        "編號": 36,
+        "發布日期": "20260721",
+        "職缺名稱": "全端主任or副理工程師 / Full-Stack  Engineer Supervisor or Assistant Manager",
+        "工作內容": "【 全端技術主任or副理工程師  】\n在 QSearch，產品的快速迭代與系統穩定是我們贏得企業客戶信任的基石。因應公司戰略升級，我們正在全面推動前後端架構的深度融合，將研發節奏朝向高效的全端（Full-Stack）敏捷開發模式演進。\n您將直接對齊執行長（CEO），作為全端精銳團隊的「核心戰鬥隊長」。\n\n這不只是個單純的技術管理職，更是讓技術服務精準落地的關鍵樞紐。除了硬核的技術專業，您需要具備卓越的商業感，能深度理解用戶的真實需求，並作為產品交付的最終把關者。您將帶領團隊消除應用層的性能瓶頸，從「被動防守交付」邁向「用技術為產品建立市場競爭力」。\n\n\n【 您將在這個職位完成什麼？（主要職責） 】\n\n◆  團隊管理與戰略落地 (Team Leadership & Strategy)\n1.跨職能敏捷推動：負責全端團隊的 KPI 設定、開發任務開單與時程掌控。帶領團隊逐步建立敏捷開發節奏，並推動前端成員向 Full-Stack 技能樹擴張。\n2.務實資源調配： 面對務實的商業營收現實，靈活評估並落實彈性的外包策略。勇敢提出階段性交付時程，在有限資源下極大化團隊人效與補位機制。\n\n◆需求落地與產品品質把關 (User Centric & QA)\n1.用戶需求轉譯： 站在第一線與執行長及產品團隊對齊，將模糊的用戶反饋與商業需求，轉化為全端團隊可落實的技術規格（Spec）。\n2.產品終極守門人： 建立嚴謹的端對端（E2E）測試與產品驗收標準，帶領團隊針對近期的 Bug 進行回歸測試，確保每次交付的產品體驗都流暢且防禦性高。\n\n◆  系統架構優化與瓶頸突破 (Architecture & Optimization)\n1.降低後端性能瓶頸： 針對現有 API 效能、高併發（High-concurrency）資料流與權限管理進行深度優化。具備良好的 SQL 語法優化與資料庫（SQL/NoSQL）串接效能調優思維，全面加強系統防禦工事。\n2.全端技術決策： 主導產品從前端使用者體驗（UX/UI）到後端資料串接的架構演進，在交付速度、系統韌性與雲端維運成本間做出最優工程取捨。\n\n\n【 我們在尋找這樣的您（必要條件） 】\n◆ 技術主管經歷： 2 年以上軟體開發團隊管理（Team Lead 或 Scrum Master）經驗，具備量能規劃、團隊技術培訓與面對時程衝突時「主動把問題攤開來談」的溝通勇氣。\n\n◆ 硬核全端實戰力： 5 年以上軟體開發經驗，具備豐富的後端架構設計能力（如 Python FastAPI/Flask 或其他主流 Web Framework），並熟練掌握前端架構（如 React/Vue/Angular 等）與資料庫操作，具備全端 DNA。\n\n◆ 用戶思維與轉譯力： 具備強大的邏輯與引導能力，不排斥理解商業邏輯，能從用戶體驗與產品落地的角度反推技術實作順序。\n\n◆ 高可擴展 API 實務： 深入理解 HTTP 通訊協定、Web API 機制及 RESTful API/GraphQL 設計，能獨立閱讀與重構 Repository，並善用 AI 工具加速 Debug 與縮小問題範圍。\n\n◆ 完整開發視野： 熟練操作 JIRA 等專案管理工具，並擁有推動完整軟體開發生命週期（SDLC）、CI/CD 自動化測試與 Docker 容器化部署的實務經驗。\n\n\n【 如果您具備以下條件，旅程將更精彩（加分項目） 】\n◆ 曾有實際帶領「純前端工程師」或「純後端工程師」成功轉型為「全端協作團隊」的轉型實績。 \n\n◆ 具備 B2B SaaS、大數據、輿情分析或高併發互聯網產品的研發與維運經驗。 \n\n◆ 善用 AI / LLM 工具（如 Prompt Engineering、自動化測試 Agent）來放大個人與團隊的工作槓桿。 \n\n◆ 具備外包團隊管理、技術範疇控管與成本結構優化的實務經驗。\n\n\n【 優渥的福利保障 】\n◆ 彈性假期平衡生活\n\n入職即享彈性：到職第一年即享有 3 天帶薪事假。\n優於法規特休：滿一年後，額外加碼 1～3 日特休。\n延長婚假期限：登記前 10 天到結婚滿一年間皆可使用。\n\n◆ 共享公司成長果實\n\n全公司業績分紅。\n三節禮金與禮品。\n\n◆ 團隊凝聚與共創\n\n每年兩次半年會：上午研討交流，中午快樂餐敘，下午教育訓練與未來展望。\n豐富團隊活動：每季一次團建（Team Building）與一次員工旅遊。\n福利共創計畫：我們持續進化福利制度，歡迎您一同參與提案。\n\n【 這趟旅程的獨特之處 】\n在 QSearch，您不是在執行被動的救火任務，而是作為產品全端技術與落地價值的實質 Owner。您將直接與執行長並肩作戰，在精實的架構中玩出大數據的無限可能。您建立的每一道技術防禦、把關的每一次產品上線，都直接決定了客戶對 QSearch 的信任度。如果您認同——主管的價值在於將商業需求落地為穩定規格，並用技術為產品賦能。那麼，這個角色正為您而設。",
+        "公司名稱": "數解人意科技股份有限公司",
+        "產業描述": "電腦軟體服務業",
+        "最低薪資": 1000000,
+        "最高薪資": 9999999,
+        "學歷要求代碼清單": [
+            3,
+            4
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001001007",
+                "description": "Linux"
+            },
+            {
+                "code": "12001002018",
+                "description": "Git"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001004032",
+                "description": "MySQL"
+            }
+        ],
+        "目前應徵人數": 7,
+        "工作連結": "https://www.104.com.tw/job/93q7o"
+    },
+    {
+        "編號": 37,
+        "發布日期": "20260727",
+        "職缺名稱": "【技術】數據工程師（Data Engineer）",
+        "工作內容": "負責 PChome 電子商務平台核心數據基礎設施的建置與維運，涵蓋多來源資料的蒐集、整合、清理、轉換與儲存，支援搜尋與推薦系統、營運分析、AIOps 與 AI/ML 等多元場景，並透過自動化工作流提升整體數據平台的效率與可靠性。\n\n【工作內容與核心任務】\n1. Data Pipeline 開發與維運 :\n設計、開發並維運批次與即時 Data Pipeline，用於蒐集、清理、轉換與儲存來自 App、Web、交易系統與第三方服務的多來源數據，確保資料完整性、一致性與可追蹤性。\n2. 數據平台與架構建置 :\n參與 Data Lake / Data Warehouse / Data Mart 的資料架構設計與實作，打造高效能、可擴展的數據平台，支援 BI 報表、探索式分析、搜尋與推薦以及機器學習訓練等應用。\n3. 與分析／ML 團隊協作 :\n與數據分析師、資料科學家、機器學習工程師及後端團隊合作，將業務需求轉化為可用的資料模型與主題資料集（Data Mart、Feature Store），共同優化數據結構與存取效能。\n4. 效能調校與成本優化 :\n針對大規模資料處理流程進行效能調校，包含查詢最佳化、資源配置、儲存策略（Partition、Cluster、壓縮格式等），並評估不同方案在成本與效能間的平衡。\n5. 數據品質與監控 :\n建立數據品質監控與告警機制（Data Quality / Data Observability），包含缺失值、異常值、延遲與 Schema 變更的偵測與處理機制，確保分析與模型使用的資料可靠。\n6. 新技術研究與導入 :\n研究並評估大數據與雲端資料相關的新技術與開源方案（如新型儲存引擎、Streaming Framework、Metadata / Lineage 工具），規劃 PoC 並推動適合公司情境的導入。\n7. 自動化工作流與 Agentic 數據營運 :\n-7.1 使用工作流與自動化平台（如 Airflow、n8n 類工具）設計並實作資料處理與資料品質檢查流程，將 ETL/ELT、排程、錯誤處理與通知自動化，降低人工操作與維運成本。\n- 7.2 與 SRE / ML 團隊合作，設計支援 AIOps / Agentic AI 的數據流（例如監控指標、Log、事件流與特徵更新管線），作為後續 AI Agent 與自動化決策的可靠資料來源。\n\n【必備條件 Must-have】\n●具備 Computer Science、Information Engineering 或相關科系背景，熟悉資料結構、演算法、作業系統與分散式系統等基礎知識。\n●理解資料處理流程（ETL / ELT）與資料生命週期管理，熟悉從資料蒐集、清理、轉換到載入與備援的整體流程。\n●熟悉分散式運算與大數據架構原理，如 Spark、Hadoop 生態系，理解其運作模式與資源管理概念。\n●具備關聯式資料庫設計與 SQL 查詢最佳化能力，熟悉 MySQL、PostgreSQL 或其他主流 RDBMS 的 Schema 設計與調校。\n\n【技能要求 Skills】\n●熟悉 Python 程式開發，能撰寫資料處理腳本、API 整合程式與自動化工具，具備良好程式設計習慣。\n●熟悉 Linux 作業系統操作與環境管理，能進行基本系統操作、排錯與效能監控。\n●熟悉 Spark、Hadoop 等分散式運算框架，能開發批次或串流數據處理任務（Batch / Streaming）。\n●熟悉關聯式資料庫操作與 SQL 語法，具備查詢優化與效能調校經驗。\n●具備實務 Data Pipeline（ETL / ELT）開發與維運經驗，能整合多來源資料與多目標系統。",
+        "公司名稱": "PChome Online_網路家庭國際資訊(股)公司",
+        "產業描述": "網際網路相關業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            3,
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001004032",
+                "description": "MySQL"
+            },
+            {
+                "code": "12001004039",
+                "description": "PostgreSQL"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001001007",
+                "description": "Linux"
+            },
+            {
+                "code": "12001004018",
+                "description": "ETL"
+            }
+        ],
+        "目前應徵人數": 14,
+        "工作連結": "https://www.104.com.tw/job/7ynrk"
+    },
+    {
+        "編號": 38,
+        "發布日期": "20260721",
+        "職缺名稱": "【資訊專才】數據平台工程師_I00022311",
+        "工作內容": "【工作內容】\n1. 參與雲端數據架構發展規劃，設計資料處理、儲存、分析架構，以符合數據科學、數據分析、行銷應用等發展\n2. 負責地端數據轉換雲端ETL Pipeline開發與維護、DevOps開發與維護\n3. 負責雲端數據平台穩定及架構優化調整，以利數據應用發展\n4. 負責監控/問題解決/維運升級 雲端數據應用服務平台\n5. 負責雲端數據應用服務平台與 Kubernetes 叢集的日常維運、資源監控、問題排除與系統升級作業，確保平台與模型服務具備高可用性與可擴展性，並持續優化 CI/CD 自動化部署流程。\n6. 協助維運數據分析與AI應用平台與機器學習與模型運行環境\n\n【需要甚麼技能/知識/職能】\n1. 具備雲端大數據平台開發經驗，熟悉資料處理、儲存與分析流程，擁有建置 Data Pipeline／ETL／ELT 流程的實務經驗，具 AWS 經驗尤佳。\n2. 具備大數據處理技術與生態系，如 Spark、Flink、Kafka、Airflow、Glue 等，並具備 Python、Scala 或 Java 等程式語言開發能力。\n3. 具備資料庫技術與資料查詢，包含關聯式資料庫（PostgreSQL、MySQL）與 NoSQL（MongoDB、Cassandra、DynamoDB）操作與優化經驗。\n4. 具備 DevOps 流程、容器化（Docker/Kubernetes）與模型部署CI/CD pipeline建置經驗。\n5. 具備系統整合與 API 設計能力，熟悉 RESTful API 架構與開發（如 Flask、FastAPI），並具備 UNIX 環境下的開發與操作經驗。\n\n【加分條件】\n1. 具有導入 Apache Iceberg / Delta Lake / Hudi 的實作經驗\n2. 持有雲端相關認證（如 AWS Certified Data Engineer、Google Cloud Professional Data Engineer 等）\n\n【未來發展(短中長期)】\n短期：熟悉金融保險業數據生態，負責數據平台開發維運。\n中期：與數據應用團隊合作，依業務場景設計並開發數據平台架構。\n長期：關注數據生態創新架構，規劃公司數據架構藍圖，支撐企業數據發展。",
+        "公司名稱": "國泰人壽保險股份有限公司_總公司_國泰金控",
+        "產業描述": "人身保險業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [],
+        "目前應徵人數": 4,
+        "工作連結": "https://www.104.com.tw/job/8qhgj"
+    },
+    {
+        "編號": 39,
+        "發布日期": "20260721",
+        "職缺名稱": "AI Engineer",
+        "工作內容": "We are building an AIDC AI service platform that provides enterprise-grade AI model deployment, Token as a Service, AI Agents, inference services, RAG, model APIs, and automated AI workflows.\nThis role will be responsible for AI model development, model serving, agent system design, inference platform integration, and integration with the AIDC Portal, Billing system, and GPU infrastructure.\nYou will lead the end-to-end process from model selection, training, deployment, inference optimization, API enablement, and commercial service delivery.\nKey Responsibilities\n•\tBuild and maintain AI model services, including LLMs, embedding models, rerankers, vision models, speech-to-text, text-to-speech, and multi-model API services. \n•\tDevelop the Token as a Service platform, including token APIs, usage tracking, token quota, rate limiting, pricing support, billing integration, API keys, and usage dashboards. \n•\tDesign and build AI Agent systems, including workflow agents, RAG agents, tool-calling agents, customer service agents, data analysis agents, internal automation agents, and multi-agent orchestration. \n•\tDeploy and optimize AI models for production inference, including model serving, GPU inference optimization, batch inference, streaming response, quantization, and evaluation of tools such as vLLM, TensorRT-LLM, Triton, Ollama, and llama.cpp. \n•\tBuild RAG and knowledge base systems, including document chunking, vector databases, embedding pipelines, retrieval strategies, prompt engineering, and evaluation pipelines. \n•\tIntegrate AI services with the AIDC platform, including GPU resource scheduling, model deployment APIs, token usage metering, portal integration, billing integration, API Gateway, and Worker-based API proxy. \n•\tEstablish AI model governance, including prompt injection protection, sensitive data handling, output moderation, model evaluation, logging, tracing, observability, cost monitoring, and performance monitoring. \nRequirements\n•\tStrong Python programming skills. \n•\tUnderstanding of LLMs, Transformers, embeddings, RAG, and modern AI application architecture. \n•\tExperience with at least one AI framework such as PyTorch, TensorFlow, or Hugging Face. \n•\tExperience building APIs using FastAPI, Flask, Express, or similar frameworks. \n•\tFamiliarity with Docker, Linux, and GPU environments. \n•\tExperience with prompt engineering and model API integration. \n•\tExperience in model deployment, inference services, or AI application development. \n•\tAbility to turn AI models into production-ready and commercially usable API services. \nPreferred Qualifications\n•\tExperience with vLLM, Triton Inference Server, TensorRT-LLM, or similar inference platforms. \n•\tExperience with Kubernetes, GPU Operator, NVIDIA CUDA, or GPU infrastructure. \n•\tExperience with RAG and vector databases such as Milvus, Qdrant, Weaviate, Pinecone, or pgvector. \n•\tExperience with LangChain, LlamaIndex, CrewAI, AutoGen, or Semantic Kernel. \n•\tExperience with model fine-tuning such as LoRA, QLoRA, or SFT. \n•\tExperience building production-grade AI Agent systems. \n•\tExperience with model compression, quantization, and inference acceleration. \n•\tExperience with billing, token metering, API monetization, or usage-based pricing. \nCommon Technology Stack\nLanguages: Python / TypeScript\nAI: PyTorch / Hugging Face / vLLM / Triton / TensorRT-LLM\nAgents: LangChain / LlamaIndex / CrewAI / AutoGen\nRAG: Embeddings / Vector DB / Reranker / Knowledge Base\nBackend: FastAPI / Flask / Node.js\nInfrastructure: Docker / Linux / NVIDIA GPU / Kubernetes\nDatabase: PostgreSQL / Redis / Vector DB\nCloudflare: Workers / Tunnel / R2 / Access\nExpected Outcomes\n•\tBuild the AIDC AI Model Serving Platform. \n•\tDeliver the Token as a Service API. \n•\tEstablish token usage tracking and billing integration. \n•\tBuild an enterprise AI Agent platform. \n•\tBuild RAG and knowledge base solutions. \n•\tEstablish model deployment, monitoring, performance optimization, and security governance workflows.",
+        "公司名稱": "麟雲數據科技有限公司",
+        "產業描述": "電腦及其週邊設備製造業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            4,
+            5
+        ],
+        "具體的軟硬體技能要求": [],
+        "目前應徵人數": 11,
+        "工作連結": "https://www.104.com.tw/job/916iq"
+    },
+    {
+        "編號": 40,
+        "發布日期": "20260727",
+        "職缺名稱": "PHP 工程師_26099",
+        "工作內容": "我們正在尋找一位具備 3-5 年以上實務經驗的資深工程師。本職位核心任務為維護、優化既有的營運後台系統與核心服務，並參與新功能的架構設計與開發。\n\n【工作內容】\n1. 系統維護與優化：維護與優化現有 PHP/Laravel 核心系統，具備良好的 Legacy Code 閱讀與重構能力。\n2. 後台前端開發：負責營運後台 UI 的維護與新功能開發 (TypeScript / React / Vite)。\n3. API 設計與整合：設計高效穩定的 REST API (Node.js Fastify / Python FastAPI)，並負責第三方服務與雲端 API 的串接整合。\n4. AI 驅動開發：實際運用 AI Agent 與 AI 工具進行程式碼閱讀、功能開發、修改及 Code Review，持續優化開發流程。\n\n\n【必要條件】\n1. 3-5 年以上 PHP 實務開發經驗，精通 PHP 8.x 與 Laravel 8 (或以上) 框架，熟悉 Blade、Routing、Controller、Middleware 等核心機制。\n2. 熟悉 TypeScript、React、Vite，具備獨立處理與維護後台 UI 的能力。\n4. 熟悉 REST API、DB schema、背景任務、Docker，具備 GitLab CI/CD 或基本部署排查能力。\n5. 有 cloud API 或第三方 API 串接經驗\n6. 能自己看 code、整理架構、補文件、排查部署問題\n7. 具備 AI 輔助開發實務經驗，曾運用 AI 進行程式碼閱讀、功能開發與修改、Code Review 等工作，並已實際操作 AI Agent 執行開發任務。",
+        "公司名稱": "遊戲橘子數位科技股份有限公司",
+        "產業描述": "其它軟體及網路相關業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            4,
+            5
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003041",
+                "description": "PHP"
+            },
+            {
+                "code": "12001004031",
+                "description": "MS SQL"
+            },
+            {
+                "code": "12001004032",
+                "description": "MySQL"
+            },
+            {
+                "code": "12001004039",
+                "description": "PostgreSQL"
+            }
+        ],
+        "目前應徵人數": 4,
+        "工作連結": "https://www.104.com.tw/job/92g43"
+    },
+    {
+        "編號": 41,
+        "發布日期": "20260727",
+        "職缺名稱": "後端軟體工程師(電服技術處)",
+        "工作內容": "一、後台系統設計與開發\n二、API原型(proto-type)開發與示範。\n三、客戶需求討論與規格書撰寫。\n四、開發文件製作與撰寫。\n\n※薪資依學經歷敘薪※",
+        "公司名稱": "凌群電腦股份有限公司",
+        "產業描述": "電腦系統整合服務業",
+        "最低薪資": 31000,
+        "最高薪資": 9999999,
+        "學歷要求代碼清單": [
+            4,
+            5
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003006",
+                "description": "ASP.NET"
+            },
+            {
+                "code": "12001003009",
+                "description": "C#"
+            },
+            {
+                "code": "12001003025",
+                "description": "Java"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001003053",
+                "description": "Spring"
+            },
+            {
+                "code": "12001004031",
+                "description": "MS SQL"
+            },
+            {
+                "code": "12001004032",
+                "description": "MySQL"
+            },
+            {
+                "code": "12001004039",
+                "description": "PostgreSQL"
+            },
+            {
+                "code": "12001006013",
+                "description": "HTML"
+            },
+            {
+                "code": "12001006017",
+                "description": "JavaScript"
+            },
+            {
+                "code": "12001006032",
+                "description": "CSS"
+            },
+            {
+                "code": "12001006034",
+                "description": "Node.js"
+            }
+        ],
+        "目前應徵人數": 4,
+        "工作連結": "https://www.104.com.tw/job/7xm8d"
+    },
+    {
+        "編號": 42,
+        "發布日期": "20260727",
+        "職缺名稱": "資料主任or副理工程師 / Data Engineer Supervisor or Assistant Manager",
+        "工作內容": "【 資料主任or副理工程師 】\n在 QSearch，數據是我們最核心的資產，也是驅動 AI 與 SaaS 產品的源頭引擎。此職位不只是技術管理職，更是 QSearch 資料競爭力的核心推手。\n您將直接對齊技術長（CTO）與公司商業戰略，帶領資料精銳團隊，在「確保資料極致穩定」的基石上，透過優化架構與控管成本，並逐步將數據資產轉化為市場上的絕對勝勢。\n\n【 您將在這個職位完成什麼？（主要職責） 】\n\n◆  團隊管理與戰略落地 (Team Leadership & Strategy)\n1.掌握市場的資料需求與我們的競爭座標： 持續掌握市場端對各類資料源的需求水準（哪些平台、哪種覆蓋深度、何種即時性是客戶真正願意付費的），並清楚評估 QSearch 在這些需求上的相對競爭力與護城河所在。\n據此，隨著公司資源的多寡，主動規劃資料能力的「擴張、維持、收斂」節奏，讓技術投資始終押在最具市場勝勢的方向上。\n\n2.量能與優先級管理： 負責資料團隊的 KPI 設定與時程掌控。在資源有限的實務現實下，靈活調配團隊量能，勇敢提出階段性交付計劃。\n\n3.整合內外部資源，主動拓展資料邊界： 不侷限於現有團隊人力，主動盤點並串接第三方/外部合作團隊（接案工程師、技術夥伴、資料供應商等），統籌內外資源協力作戰。\n\n4.面對市場上不斷變化的平台與資料源，主動探索各種資料挖掘的可能性與技術路徑，讓團隊的產出規模不受限於編制大小。\n\n5.跨團隊溝通橋樑： 與產品（PM）、客戶成功（CS）、銷售（Sales）緊密協作，將市場對數據的需求，轉譯為團隊的技術規格與補位機制。\n\n◆  資料資產治理與架構穩定 (Data Governance & Reliability)\n1.資料源分級制度： 建立海量數據源（涵蓋 FB, Threads, YouTube, IG 及跨國新聞論壇）的分級管理機制（Tiering），定義不同級別的 SLA（服務級別協定）。\n\n2.穩定度與品質防禦： 帶領團隊降低後端瓶頸、建構資料缺漏主動偵查與回爬監控節奏，確保台灣與香港（MVP）資料流的穩定交付。\n\n◆  成本優化與技術決策 (FinOps & Architecture Decisions)\n1.雲端與第三方資費控管： 身為資料成本的守門人，持續探索降低資料取得（如 Proxy/Unblocker 服務、API 逆向）與雲端基礎設施維運成本的方法。\n\n2.技術架構指導： 指導團隊進行高速分散式爬蟲（Python / FastAPI / GCP）與全文檢索資料庫（例：Solr/Elasticsearch / SQL）的架構演進，在效能、穩定度與成本間做出最佳工程取捨。\n\n【 我們在尋找這樣的您（必要條件） 】\n1. 技術領導經歷： 具備 2 年以上技術團隊管理（Team Lead 或 Scrum Master）經驗，有敏捷開發、量能規劃與跨功能團隊（Cross-functional）協作實務。 \n\n2. 硬核資料工程背景： 5 年以上 Data Engineering 或分布式爬蟲系統開發經驗，精通 Python 生態系（如 FastAPI），並對海量數據的擷取、解析、清洗與儲存管線有深刻理解。\n \n3. 現代雲端與資料庫實務： 熟悉主流雲端平台（以 GCP 尤佳，如 Cloud Run、Cloud Tasks、Pub/Sub）之架構設計，並熟悉 Elasticsearch、Apache Solr 或大型關聯式資料庫之效能調優。 \n\n4. 架構與思維： 具備優異的系統設計能力，能面對複雜、高併發（High-concurrency）且不穩定的外部網路環境，設計出具備容錯與備援機制的解耦架構。 \n\n5. 商業與數據思維： 不只專注技術，更能理解商業指標（如營收、客戶流失率），並能將市場競爭態勢轉化為資料策略，習慣以數據指標（SLA、成本 Log、Coverage 率）來驅動技術決策。\n\n【 如果您具備以下條件，旅程將更精彩（加分項目） 】\n\n◆擁有將「資料工程」與「NLP / LLM / 傳統機器學習」結合的實務經驗，能指導團隊進行詞庫整理、數據標籤化或 AI Agent 應用。 \n\n◆ 具備出色的 FinOps（雲端財務運營）實績，曾有過大幅優化第三方代理服務（如 BrightData、Apify）或雲端資費成本的成功案例。 \n\n◆ 具備跨境數據流（如香港或東南亞市場之社群、媒體、論壇）的對抗與架構落地經驗。 \n\n◆ 曾實際建立外包協作或標準化實習生培訓流程，並有放大團隊人效的具體成果。\n\n【 優渥的福利保障 】\n◆ 彈性假期平衡生活\n\n入職即享彈性：到職第一年即享有 3 天帶薪事假。\n優於法規特休：滿一年後，額外加碼 1～3 日特休。\n延長婚假期限：登記前 10 天到結婚滿一年間皆可使用。\n\n◆ 共享公司成長果實\n\n全公司業績分紅。\n三節禮金與禮品。\n\n◆ 團隊凝聚與共創\n\n每年兩次半年會：上午研討交流，中午快樂餐敘，下午教育訓練與未來展望。\n豐富團隊活動：每年兩次團建（Team Building）與一次員工旅遊。\n福利共創計畫：我們持續進化福利制度，歡迎您一同參與提案。\n\n【 這趟旅程的獨特之處 】\n在 QSearch，您不是在維持一個例行運作的既定部門，而是作為資料競爭力的實質 Owner。您將與 CTO 並肩作戰，在多變的社群與媒體生態中建立技術防禦壁壘。我們重視務實的商業現實，更渴望突破邊界的工程智慧。我們期待的你，是那種會對「和一群人一起打造資料流」這件事著迷的人——如果你渴望帶領團隊從「穩定交付」邁向「建立行業勝勢」，這正是展現你影響力的舞台。",
+        "公司名稱": "數解人意科技股份有限公司",
+        "產業描述": "電腦軟體服務業",
+        "最低薪資": 1000000,
+        "最高薪資": 9999999,
+        "學歷要求代碼清單": [
+            3,
+            4
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001002018",
+                "description": "Git"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001004032",
+                "description": "MySQL"
+            }
+        ],
+        "目前應徵人數": 6,
+        "工作連結": "https://www.104.com.tw/job/92x8d"
+    },
+    {
+        "編號": 43,
+        "發布日期": "20260722",
+        "職缺名稱": "AI架構師",
+        "工作內容": "負責企業人工智慧模型、機器學習平台與數據管線的架構設計、技術選型與系統整合，以最大化AI應用落地與智慧化營運效率。",
+        "公司名稱": "鴻海精密工業股份有限公司",
+        "產業描述": "消費性電子產品製造業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [],
+        "目前應徵人數": 19,
+        "工作連結": "https://www.104.com.tw/job/92zz4"
+    },
+    {
+        "編號": 44,
+        "發布日期": "20260727",
+        "職缺名稱": "AI 與Digital Twin應用工程師_15731",
+        "工作內容": "加入我們的團隊，您將有機會設計和開發創新的full-stack application，專注於我們的企業級 Agentic AI 和數位孿生(Digital Twins)平台，推動行業的數字化轉型。我們正在尋找熱情洋溢的個人，渴望構建高性能的 AI 驅動應用程序，整合大型語言模型和實時資料處理等尖端技術，為企業用戶提供卓越的體驗。在這個角色中，您將與跨職能團隊密切合作，將業務需求轉化為創新技術解決方案，確保我們的系統達到最高的安全和性能標準，並成為推動行業進步的關鍵角色。\n\n以下是此職位的職責和要求：\n1.構建和優化可擴展的高性能 AI 驅動企業應用程序，整合大型語言模型、多代理系統和實時資料處理。\n2.與 Nvidia Omniverse 集成，實現與虛擬空間相關的應用程序。\n3.與 AI/ML、雲和資料工程團隊合作，將 AI 模型、data engineering和simulation environment集成到企業工作流程中。\n4.與產品經理、資料科學家和工程師合作，將業務需求轉化為技術解決方案。\n5.確保數位孿生系統應用程序的高性能、可擴展性和安全性，滿足企業級需求。\n6.開發和優化平台上的模擬與開發環境。",
+        "公司名稱": "和碩集團_和碩聯合科技股份有限公司",
+        "產業描述": "電腦及其週邊設備製造業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            5
+        ],
+        "具體的軟硬體技能要求": [],
+        "目前應徵人數": 22,
+        "工作連結": "https://www.104.com.tw/job/923fk"
+    },
+    {
+        "編號": 45,
+        "發布日期": "20260727",
+        "職缺名稱": "AI 與Digital Twin應用工程師_15771",
+        "工作內容": "## 關於我們\n\n過去多年，我們團隊打造並營運了一套全方位的 AI 與Digital Twin平台，從數據智慧到 AI 基礎設施一應俱全：\n**iPLAS — Big Data Platform** — 大規模資料擷取、處理與分析管線，驅動 AI 各項計畫。提供即時視覺化儀表板，涵蓋 FPY、OEE 等廠區數據。\n**MLOps Platform** — 端到端模型生命週期管理，從資料收集、標註、訓練、評估到部署、監控與持續改進。\n**LLM Platform** — 企業級 AI Agent、RAG（檢索增強生成）、MCP（Model Context Protocol）與Skill整合平台，同時服務內部與外部客戶。\n**NVIDIA Omniverse & Digital Twins** — 基於 Omniverse 平台構建數位孿生應用，將虛擬空間與實體世界連接，實現模擬、監控與最佳化的閉環。\n現在我們進入下一階段：**快速 AI 整合應用與 AI 解決方案交付**。我們正從平台建設轉向直接以 AI 解決業務問題——設計架構、實作方案、快速部署。這意味著將深厚的平台專業轉化為立即可用的生產級 AI 應用。\n\n---\n\n## 關於此職位\n\n加入我們的團隊，您將設計與開發創新的 full-stack 應用程式，專注於企業級 **Agentic AI** 與**數位孿生（Digital Twins）** 平台，推動產業數位轉型。\n我們正在尋找對構建高效能 AI 驅動應用充滿熱情的人才——整合大型語言模型、即時資料處理、數位孿生等尖端技術，為企業用戶提供卓越體驗。在這個角色中，您不僅是寫程式——而是**以 AI 加速的方式建構解決方案**，運用我們成熟的平台（Agents、RAG、MCP、Skill、Digital Twin）作為基礎，快速將平台能力轉化為解決真實問題的生產級方案。\n我們相信下一代工程師的定義，不只是你寫出什麼程式碼，而是**你如何有效地與 AI 協作來解決問題**。如果你日常使用 Claude Code、Cursor、Copilot、Codex 等工具，並渴望在經過實戰驗證的 AI 平台上交付解決方案——我們期待與你合作。\n\n---\n\n## 職責\n\n**AI 解決方案開發** — 運用既有 LLM 平台（Agents、RAG、MCP、Skill）快速構建 AI 整合應用，將平台能力轉化為解決業務問題的生產級方案。\n**數位孿生應用開發** — 與 NVIDIA Omniverse 整合，開發虛擬空間相關應用；開發並優化平台上的模擬與開發環境，確保數位孿生系統的高效能、可擴展性與安全性。\n**Full-Stack 實作** — 跨前端、後端與雲端設計並實作端到端方案——從架構設計、原型驗證到部署監控。\n**AI 增強工程** — 日常使用 AI 編碼工具（如 OpenCode）加速開發、Code Review、除錯與文件撰寫，樹立 AI-Native 工程效率標準。\n**平台整合** — 將應用連接至 AI 平台服務（MLOps 管線、LLM 端點、Agent/RAG API、MCP 工具伺服器），充分理解平台以快速組合服務構建新方案。\n**跨團隊協作** — 與產品經理、資料科學家、AI/ML 及伺服器維運團隊合作，將業務需求轉化為 AI 驅動的技術方案，並在緊湊時程內交付可運作的解決方案。\n\n---\n## 我們提供\n\n- 日常使用業界流行的 AI 編碼工具 OpenCode 與平台\n- 公司提供700B以上的Model API，無使用Token限制，讓你盡情實驗與創新",
+        "公司名稱": "和碩集團_和碩聯合科技股份有限公司",
+        "產業描述": "電腦及其週邊設備製造業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            5
+        ],
+        "具體的軟硬體技能要求": [],
+        "目前應徵人數": 13,
+        "工作連結": "https://www.104.com.tw/job/92crb"
+    },
+    {
+        "編號": 46,
+        "發布日期": "20260721",
+        "職缺名稱": "[台北/高雄] 資深後端工程師 Senior Backend Engineer (Python/Django)",
+        "工作內容": "Are you ready to dive into the exciting world of computer vision AI development? At Linker Vision, you'll collaborate with a talented team to build an innovative AI platform that promises to revolutionize the industry. We're passionate about pushing the boundaries of AI technology and making a difference in the world. Join our dynamic team where innovation thrives, and your contributions matter.\n\nWhat You Will Do:\n▸ Participate in the full development lifecycle of the MLOps systems\n▸ Design robust and scalable backend systems that support AI services and data-intensive workloads\n▸ Identify system performance bottlenecks and improve system reliability and efficiency\n▸ Translate ambiguous business requirements into well-defined technical solutions\n▸ Design backend architectures and system components for scalable AI platforms\n▸ Provide technical guidance to team members and contribute to a developer-friendly engineering environment\n▸ Build reusable components and libraries to support future development\n\nWhat Skill/Experience You Must Have:\n▸ 3–5+ years of backend development experience in production systems\n▸ Proficient in Python and experienced with Python web frameworks (we use Django and FastAPI)\n▸ Experience designing scalable backend architectures or distributed systems\n▸ Strong experience with relational databases (we use PostgreSQL), including performance tuning\n▸ Experience writing unit tests, integration tests, and automated testing pipelines\n▸ Strong understanding of containerized technologies and orchestration tools (e.g., Docker, Kubernetes, Helm)\n▸ Familiar with cloud platforms (e.g., Azure, AWS, GCP)\n▸ Experience with CI/CD tools (e.g., GitHub Actions, Azure pipeline)\n\n\n▋面試流程\nStage 1. HackerRank Coding Test (1h)\nStage 2. HR Phone(10 mins), RD Manager (2h)\nStage 3. CTO, CEO",
+        "公司名稱": "Linker Vision Co., Ltd._鑫蘊林科股份有限公司",
+        "產業描述": "電腦軟體服務業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001001007",
+                "description": "Linux"
+            },
+            {
+                "code": "12001002018",
+                "description": "Git"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001004039",
+                "description": "PostgreSQL"
+            },
+            {
+                "code": "12001005023",
+                "description": "AWS"
+            },
+            {
+                "code": "12001006017",
+                "description": "JavaScript"
+            },
+            {
+                "code": "12001006043",
+                "description": "Django"
+            }
+        ],
+        "目前應徵人數": 4,
+        "工作連結": "https://www.104.com.tw/job/7ize1"
+    },
+    {
+        "編號": 47,
+        "發布日期": "20260715",
+        "職缺名稱": "AI 應用開發工程師",
+        "工作內容": "【工作內容】\n1. 以 Next.js（TypeScript）開發前後端，打造企業內部系統與工具\n2. 使用 Python（FastAPI / Flask）開發 API、資料處理與自動化腳本\n3. 以 C# / .NET 開發及維護系統，並開發 Revit / ZWCAD / TEKLA等 BIM/CAD 外掛與自動化\n4. PostgreSQL 資料庫設計與維運\n5. 開發並整合企業內部 AI 服務：串接內網 LLM、RAG、把 AI 能力落地到系統\n6. 跨部門合作，用內部軟體簡化、自動化重複性工作\n7. 串接並整合既有企業內部系統\n8. 以 Docker 容器化部署至內部 VM，維護服務穩定運行\n9. 設計並架構自動化流程（n8n）\n※ 團隊採 AI 輔助開發，每人配 AI 協作工具；我們重視學習力與判斷力，勝過現成技能。",
+        "公司名稱": "潤弘精密工程事業股份有限公司",
+        "產業描述": "建築工程業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001006017",
+                "description": "JavaScript"
+            },
+            {
+                "code": "12001006032",
+                "description": "CSS"
+            },
+            {
+                "code": "12001006013",
+                "description": "HTML"
+            },
+            {
+                "code": "12001003097",
+                "description": "LLM"
+            }
+        ],
+        "目前應徵人數": 19,
+        "工作連結": "https://www.104.com.tw/job/8wjx7"
+    },
+    {
+        "編號": 48,
+        "發布日期": "20260721",
+        "職缺名稱": "I108 LLM應用平台架構師(可遠端工作)",
+        "工作內容": "【為什麼要加入台灣大哥大 IT 攻城精英團隊】\n1.我們有穩定的福利制度，也有新創公司般的工作挑戰\n2.我們致力打造一起學習、正向鼓勵回饋的工作環境\n3.我們有體貼的居家上班制度\n4.我們不是傳統的電信公司!正加速往區域級科技電信集團目標大步邁進\n5.我們能讓你從「攻城師」升級為「攻城精英」，這裡絕對是個讓你可以升級武器、切磋技能、激發潛能的難得機會\n6.我們還有一位跨領域身經百戰、兼具感性與知性、熱愛分享，每週都請喝咖啡的超強 CIO 隊長！\n\n【我們喜歡什麼樣的人】\n1.具備團隊合作精神的 team player\n2.優異的溝通及表達能力\n3.開創性思考的能力\n4.極端正面的工作態度、積極進取\n5.具備優異的技術專案規劃、統籌與實作能力\n6.對新興技術展現優異的理解能力及應用思維\n工作不是人生的全部，但是一份精彩的工作會豐富成就你更好的人生\n請給自己也給我們一個機會，加入我們一同持續精進IT專業技術，改寫自己的人生與改寫世界，讓我們一起變得更好，歡迎登艦！\n\n【工作內容】\n1. AI大腦平台設計與建置：負責設計和建置前後端分離的Web系統，前端使用React.js框架，後端使用Python，為智能客服或知識管理等系統提供AI應答能力。\n2. LLM整合：AI大腦平台整合LLM以提供高品質的AI應答內容。特別是使用RAG技術，結合檢索和生成能力，以提高回應的準確性和相關性。\n3. Agent Flow設計：設計和優化Agent Flow，以確保AI系統能夠順暢地處理用戶請求，提供流暢的互動體驗。\n4. Agentic AI應用：應用Agentic AI技術，使AI系統能夠主動地與用戶互動，提供更智能化的服務。\n5. 系統性能優化：監控和優化AI大腦平台的性能，確保系統穩定運行並能適應業務需求的變化。\n6. 跨部門協作：與業務團隊、RD團隊工程師合作，確保AI解決方案符合業務需求。\n7. 技術指導與培訓：提供技術指導和培訓，幫助RD團隊成員了解和使用AI技術。\n\n【必備技能】\n1. 深度學習和機器學習：具備深度學習和機器學習的專業知識。\n2. 生成式AI相關技術：熟悉自然語言處理(NLP)理論、Large Language Model、Transformer等。\n3. 程式開發技能：精通Python、HTML、JavaScript等編程語言，並熟悉FastAPI、langchain等框架 (若熟悉React.js等前端框架更佳)。\n4. 資料處理和分析：能夠使用SQL、Pandas、NumPy等工具進行資料處理和分析。\n5. 系統架構設計：具備設計和構建大規模分散式系統的經驗。\n6. 雲平台：熟悉AWS、Google Cloud、Azure等至少一個公有雲平台的使用。\n7. RAG技術實作：有實際應用RAG技術的經驗，能夠將其整合到AI系統中以提升應答的準確性和相關性。\n8. 2年以上深度學習模型技術之實戰開發經驗及流程分析規劃，具研究與實作經驗，並有能力介紹使用方法、應用或原理。\n\n【加分條件】\n1. AI框架：熟練掌握PyTorch或TensorFlow等AI框架或有相關開發經驗。\n2. AI應用經驗：有過生成式AI應用開發經驗，尤其是在智能客服或知識管理系統領域。\n3. Agent Flow優化經驗：有過Agent Flow設計和優化的經驗，能夠提升用戶互動體驗。\n4. Agentic AI應用經驗：有過Agentic AI的實踐經驗，能夠使AI系統更具主動性和智能化。\n5. 新技術的研發能力：時常關注最新技術趨勢，例如從期刊、論文、Github上的open source等資源了解最新技術，並應用於系統的研發。\n6. 跨部門合作經驗：有過與不同部門合作的經驗，例如與業務團隊、RD團隊或資料科學家合作。\n7. 創新能力：能夠提出創新的解決方案並快速解決技術問題。\n8. 善用 AI coding tools 加速開發並提升品質的經驗\n9. 具備英文聽/說/讀/寫基本能力，有多益(TOEIC)聽讀550分以上尤佳\n\n【薪資待遇】月薪依能力與經歷核敘；若績效達平均水準者，年薪約81~108萬，績效優者年薪將更高。",
+        "公司名稱": "台灣大哥大股份有限公司",
+        "產業描述": "電信相關業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [],
+        "目前應徵人數": 24,
+        "工作連結": "https://www.104.com.tw/job/8b54k"
+    },
+    {
+        "編號": 49,
+        "發布日期": "20260723",
+        "職缺名稱": "Java全端工程師(無經驗可) - F22Q",
+        "工作內容": "1. 負責金融系統 Java 程式設計、開發及維護\n2. 依系統規格進行功能開發與程式單元測試\n3. 串接資料庫、API及第三方金融服務介面\n4. 協助排除系統異常，進行效能優化與問題修正\n5. 配合系統測試、版本部署及正式環境上線作業",
+        "公司名稱": "精誠資訊股份有限公司",
+        "產業描述": "電腦系統整合服務業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            4,
+            5
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001002017",
+                "description": "Jenkins"
+            },
+            {
+                "code": "12001002018",
+                "description": "Git"
+            },
+            {
+                "code": "12001003025",
+                "description": "Java"
+            },
+            {
+                "code": "12001004031",
+                "description": "MS SQL"
+            },
+            {
+                "code": "12001004035",
+                "description": "Oracle"
+            },
+            {
+                "code": "12001006036",
+                "description": "ReactJS"
+            },
+            {
+                "code": "12001006037",
+                "description": "AngularJS"
+            },
+            {
+                "code": "12001006039",
+                "description": "Redux"
+            }
+        ],
+        "目前應徵人數": 17,
+        "工作連結": "https://www.104.com.tw/job/8nwuv"
+    },
+    {
+        "編號": 50,
+        "發布日期": "20260721",
+        "職缺名稱": "【MyGo AI大數據】Proptech/Fintech-Python後端工程師/資料科學家/數據分析師/資料工程師",
+        "工作內容": "MyGo AI的企業使命就是分析全世界開發地區的房地產大數據，開創先例利用AI創造跨國投資先機。\n\n我們是一群共同組成的高戰鬥力金融科技（Proptech）平台開發團隊，\n可以自建AI 從0 到1 的一群工程師，在台灣做了世界第一個AI房地產大模型。\nMyGo AI 大數據 (https://www.mygo.com/mygoai)\n\n世界獨一無二提供完整的建物/土地鑑價報告，\n正拓展AI房地產鑑價大模型至全世界，邀請您下一步踏入歐美市場的先機。\n房地產與半導體，是全世界2個最重要、最有潛力的結構性數據。\n\n我們正在找具有熱誠、豐富產業經驗、有想法、熱愛『數據清洗』與『數據分析』且期待國際舞台的夥伴的高手，誠摯地邀請您的加入。\n\n\n【工作內容、基本技能】\n\n1. 良好的溝通、學習、Debug、邏輯思考能力 \n2.透過數據收集、清理(ETL)、資料分析、Data Pipeline，協助各部門改善與優化現有流程，提升效率。\n3.使用Python到出神入化境界，能破別人所解不了的乾淨數據。\n4. Python、Selenium、Playwright等 網路爬蟲相關及網站常見反爬蟲策略經驗。 \n5.將分析結果視覺化呈現，利於團隊進行後續決策規劃。\n6. 熟悉 MySQL / maria DB ，能提取與分析數據。\n7. 參與過資料視覺化相關專案開發 。\n8. 使用 Python 及 Django 、 FastAPI經驗。 \n9. 開發過 API系統。\n10.熱愛數據分析，喜愛跨行業/領域的挑戰，願意主動學習非專長領域的相關知識技術。\n\n\n【特別加項】如了以上技能＋特別加項者，請至另一職務應徵AI 資料科學家。\n1. 參與過 GIS 相關專案開發\n2. 參與過網路爬蟲相關專案開發\n3. 參與過高營收產品開發\n4. 熟悉 Docker Compose 撰寫\n5. 熟悉 Docker 建立及管理專案\n6. 使用 Azure 經驗\n7. 使用 MySQL 或 MongoDB 經驗\n8. 使用 Nginx / Apache web server 經驗\n9. 使用 socket.io 經驗\n10. 使用 crontab 經驗\n11. 熟悉 ReactJS 相關 SPA 經驗\n12. 熟悉 Linux 指令\n13. 熟悉 NPM, Yarn 管理模組經驗\n14. 參與過AI、機器學習相關專案開發\n15. 有大型語言模型LLM、RAG、NLP等相關專案開發經驗",
+        "公司名稱": "MyGo商學苑_平安房屋仲介股份有限公司",
+        "產業描述": "不動產經營業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001004018",
+                "description": "ETL"
+            }
+        ],
+        "目前應徵人數": 15,
+        "工作連結": "https://www.104.com.tw/job/6yjxf"
+    },
+    {
+        "編號": 51,
+        "發布日期": "20260727",
+        "職缺名稱": "後端工程師 Backend Engineer",
+        "工作內容": "後端工程師 (Backend Engineer)\n我們正在尋找一位不只懂程式碼，而且真正理解**「技術如何驅動產品與商業價值」**的後端夥伴。\n\n你擅長從複雜的業務需求中捕捉關鍵訊號——可能是一個系統架構需要更高彈性的擴展、一個跨團隊流程需要更順暢的 API 串接，或是一套既有邏輯可以透過更優雅的方式重整，以支持公司服務企業客戶的發展節奏。\n\n▍你將在這個職位完成什麼？\n這是一場建構高可靠性系統與提升開發效率的技術旅程：\n\n▼ 建立堅實基礎：穩定與效率並行\n\nAPI 開發與維護： 負責高品質 API 的撰寫，確保業務邏輯的嚴謹與系統運作的穩定性。\n\n開發流程管理： 熟練運用 Git (Git Flow) 進行版本控制，主導高品質的 Code Review，確保團隊代碼的健壯性。\n\n環境與基礎設施： 運用 GCP / AWS / Azure 等雲端經驗，確保後端服務與資料庫（MySQL / PostgreSQL）的最佳配置。\n\n獨立作業與交付： 具備強大的問題解決能力，能從零到一獨立完成功能開發，並確保交付品質。\n\n▼ 建立競爭優勢：架構與協作賦能\n\n深化團隊協作： 透過與前端、產品團隊的 Co-work，落實前後端分離與 RESTful API 設計，提升整體開發動能。\n\n架構思考與優化： 致力於撰寫可維護、易擴展的代碼架構，不僅是寫功能，更是為了支持業務模式的快速變遷。\n\n技術成長與分享： 保持學習熱情，主動將新技術、新工具轉化為團隊的競爭優勢。\n\n▼ 打造下一代系統：自動化與流程賦能\n\n推動流程優化： 透過技術手段或流程重整（如 Docker/CI/CD），提升開發部門的交付效率與準確度。\n\n數據處理效率： 導入高效能解決方案，優化資料查詢與處理體驗，確保 2B 端複雜數據流轉順暢。\n\n技術文件沉澱： 透過閱讀與撰寫技術文件，將技術知識內化為公司的技術基石。\n\n▍必要能力\n語言與框架： 熟悉 Python 及其框架 (FastAPI、Flask) 或其他後端主流語言。\n\n資料庫管理： 熟悉 MySQL 或是 PostgreSQL 等關聯式資料庫應用。\n\n協作工具： 熟悉 Git (Git Flow) 版本控制流程。\n\n核心概念： 熟悉 API 設計 (RESTful)、前後端分離，並對程式碼的可維護性有追求。\n\n雲端經驗： 具備雲端平台使用經驗 (GCP、AWS 或 Azure)。\n\n軟實力： 擅長溝通協調，具備與其他團隊 Co-work 的經驗，並能獨立完成交辦作業。\n\n▍如果你具備以下特質，這趟旅程將更精彩（加分項目）\n技術廣度： 有 Elasticsearch 使用經驗，或熟悉 JavaScript/TypeScript 能與前端深度共鳴。\n\n自動化流程： 熟悉 Docker 容器化概念或具備 CI/CD 流程經驗。\n\n高併發處理： 具備處理大量數據或高併發場景的實務經驗（如系統曾面臨流量挑戰）。\n\n自主學習： 具備良好的英文技術文件閱讀能力，或能思考如何導入 AI 工具優化開發效率。\n\n▍這趟旅程的獨特之處\n你不是在執行既定的 開發任務 (Tickets)，而是在定義產品的成長基因。在 2B 的世界裡，穩定度與邏輯的嚴謹性是我們的核心，你建立的每一項架構、優化的每一行代碼，都將成為公司持續成長的基石。\n\n▍員工福利\n除勞基法基本的保障外\n滿一年後有額外優於勞基法的1~3日特休\n一入職即享有3天帶薪事假\n持續不斷調整的福利也歡迎您一同參與提案",
+        "公司名稱": "數解人意科技股份有限公司",
+        "產業描述": "電腦軟體服務業",
+        "最低薪資": 53000,
+        "最高薪資": 9999999,
+        "學歷要求代碼清單": [
+            2
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001001007",
+                "description": "Linux"
+            },
+            {
+                "code": "12001002018",
+                "description": "Git"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001004032",
+                "description": "MySQL"
+            }
+        ],
+        "目前應徵人數": 17,
+        "工作連結": "https://www.104.com.tw/job/7uhbp"
+    },
+    {
+        "編號": 52,
+        "發布日期": "20260727",
+        "職缺名稱": "AI應用工程師(6R)",
+        "工作內容": "1.運用既有AI技術解決軟體開發問題。\n2.運用既有AI技術提升專案開發效率。\n3.串接既有AI技術，建置AI服務。\n4.客戶需求討論與規格書撰寫。\n5.開發文件製作與撰寫。\n\n*薪資依學經歷敘薪",
+        "公司名稱": "凌群電腦股份有限公司",
+        "產業描述": "電腦系統整合服務業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            4,
+            5
+        ],
+        "具體的軟硬體技能要求": [],
+        "目前應徵人數": 12,
+        "工作連結": "https://www.104.com.tw/job/7yun8"
+    },
+    {
+        "編號": 53,
+        "發布日期": "20260721",
+        "職缺名稱": "資料工程師  Data Engineer",
+        "工作內容": "【 資料工程師 ( Data Engineer) 】\n\n在 QSearch，數據是我們最核心的資產。此角色的核心目標是建構公司大數據生態系的「源頭引擎」。您將負責設計、開發與維運可擴展的高速分散式爬蟲系統，與各平台反爬蟲機制正面對決，並優化高併發的 Data Pipeline。這不只是單純的資料抓取，而是需要在效能、系統穩定度與雲端成本（FinOps）之間做出工程智慧取捨的高價值職位。\n\n【 您將在這個職位完成什麼？ 】\n\n◆  分散式爬蟲系統架構與開發 (Architecture & Crawler Engine)\n\n分層架構設計： 開發可擴展的高速分散式爬蟲系統；採分層架構（擷取 Crawler / 解析 Parser / 彙整 Digest），將網頁請求與資料解析解耦，並具備暫存與資料備援機制，以提升穩定度與可替換性。\n\n多元平台數據處理： 處理多種網頁或平台的資料，包含但不限於：社群媒體、影音、新聞、論壇、部落格及內容網站等，並涵蓋跨境與多語系網域。\n\n核心協作： 與其他夥伴協作，完成 API 開發、資料服務介面與自動化／任務編排流程。\n\n技術傳承： 撰寫技術文件、架構圖與維運手冊，提升團隊知識共享與交接效率。\n\n註：團隊目前技術棧以 Python（FastAPI + Pydantic）為主；雲端平台主要運用 Google Cloud Platform（Cloud Run、Cloud Tasks、Cloud Build 等），任務編排朝 Cloud Tasks / Pub-Sub 與自建排程服務發展。如有 AWS 使用經驗為加分，非必要條件。\n\n◆ 反偵測對抗與防禦工事 (Anti-Scraping & Reverse Engineering)\n\n反偵測與來源維運： 研究並突破各平台反爬蟲機制，包含商用 proxy / unblocker 服務之整合與成本控管、自建 Proxy pool、Cookie / Token 生命週期管理。\n\n逆向工程重建： 進行私有 API（GraphQL / XHR）逆向與請求重建，確保數據抓取的極致穩定。\n\n◆ 數據管線維運與品質防禦 (Data Pipeline & Quality Assurance)\n\n品質保障與監控： 建立爬蟲監控與資料品質保障機制，包含資料完整性驗證、回補（backfill）流程、用量與成本 log 追蹤，並快速排除運作障礙。\n\n效能與成本平衡： 持續優化 Data Pipeline 之效能、效率、穩定度與成本，能在效能、穩定度與雲端／第三方服務成本之間做出合理取捨。\n\n【 我們在尋找這樣的您 (必要項目) 】\n\n◆ 核心技術硬實力\n\n1. 2 年以上豐富的 Python 開發實務，具備優秀的模組化設計與全方位的錯誤處理（Error Handling）思維。\n\n2. 具備熟練的網路爬蟲開發經驗，對定期、長時間高負載運行的爬蟲架構有深入實作心得者佳。\n\n3. 精通 HTML/XML、CSS 及 JavaScript 等前端基礎，具備敏銳的網頁結構解構能力，能精準處理並分析動態載入的網頁內容。\n\n4. 深入理解 HTTP 通訊協定與 Web API 技術機制，擁有拆解前端請求（包含 GraphQL / XHR / 各平台私有 API）並進行高度請求重建的逆向實力。\n\n5. 具備現代全文檢索資料庫（如 Elasticsearch、Apache Solr）的核心架構概念，並熟練運用 SQL 進行資料正規化設計。\n\n6. 熟悉 Git 基礎操作與 Git Flow 分支管理，具備良好的團隊程式碼協作精神。\n\n【 如果您具備以下特質，旅程將更精彩 ( 加分項目 ) 】\n\n1. 擁有 GCP（Cloud Run、Cloud Tasks、Cloud Build）的部署與資源管理經驗，若同時具備 AWS 雲端實務則更佳。\n\n2. 熟悉 Python Web 開發框架（如 FastAPI / Flask），並具備運用 Pydantic 進行資料強型別驗證的開發經歷。\n\n3. 曾實際評估或整合第三方資料擷取與代理服務（如 BrightData、Apify、Decodo 等），並在成本、速度與高穩定度之間進行過權衡評估。\n\n4. 具備瀏覽器自動化測試工具（如 Playwright / Selenium / Puppeteer）的操作經驗，或擁有豐富的私有 API 逆向擷取實績。\n\n5. 熟悉 CI/CD 自動化測試與部署流程，曾操作過 Cloud Build 或 GitLab CI 等自動化工具。\n\n6. 具備 Docker 容器化技術，能獨立建立 Image 並進行 Container 部署與管理。\n\n7. 曾運用任務佇列（Task Queue）或 Data Pipeline 編排工具（如 Cloud Tasks、Pub/Sub 或 Airflow）進行大型專案架構設計。\n\n8. 對雲端架構與第三方服務成本具備敏感度，擁有現代雲端財務管理（FinOps）的基礎認知。\n\n9. 擁抱開源文化，曾有參與開源程式碼（Open Source Project）開發或維護的經驗。\n\n【 優渥的福利保障 】\n\n◆ 彈性假期平衡生活\n\n入職即享彈性：到職第一年即享有 3 天帶薪事假。\n\n優於法規特休：滿一年後，額外加碼 1~3 日特休。\n\n延長婚假期限：登記前 10 天到結婚滿一年間皆可使用。\n\n◆ 共享公司成長果實\n\n全公司業績分紅。\n\n三節禮金與禮品。\n\n◆ 團隊凝聚與共創\n\n每年兩次半年會：上午研討交流，下午快樂餐敘。\n\n豐富團隊活動：每年兩次團建（Team Building）與一次員工旅遊。\n\n福利共創計畫：我們持續進化福利制度，歡迎您一同參與提案。\n\n【 這趟旅程的獨特之處 】\n\n在 QSearch，您不是在維護夕陽系統，而是站在大數據的最前線，定義數據採集的「技術上限」。您寫下的每一段逆向工程程式碼、優化的每一條 Pipeline，都直接餵養著公司的 AI 與數據核心，決定了公司產品的競爭優勢。\n\n如果您認同——爬蟲的最高境界是優雅地突破邊界，而資料工程的價值在於將混亂的網絡轉化為結構化的寶藏。那麼，這個角色正為您而設。",
+        "公司名稱": "數解人意科技股份有限公司",
+        "產業描述": "電腦軟體服務業",
+        "最低薪資": 50000,
+        "最高薪資": 9999999,
+        "學歷要求代碼清單": [
+            3,
+            4
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001002018",
+                "description": "Git"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001004032",
+                "description": "MySQL"
+            }
+        ],
+        "目前應徵人數": 21,
+        "工作連結": "https://www.104.com.tw/job/92847"
+    },
+    {
+        "編號": 54,
+        "發布日期": "20260723",
+        "職缺名稱": "AI應用開發工程師(上班地點: 台北、苗栗)",
+        "工作內容": "1. AI應用服務部署與開發：負責AI應用服務的建置、訓練與維護，確保系統穩定運行及持續優化。\n2. AI軟體開發：進行AI軟體的需求分析、系統設計及程式撰寫，打造高效能的解決方案。\n3. 效能優化與資料處理：結合AI資料預處理技術及開發工具，提升系統效能與執行效率。\n4. 前沿技術研究與應用：深入研究、評估並應用最新人工智慧技術，為團隊提供技術支持與創新方向。\n5. AI工具推廣與整合：探索並評估最新AI工具，推廣應用於業務場景，協助提升團隊效率與能力。\n\n▲ 完善的培訓制度，可兼顧工作與生活之平衡。\n▲ 總公司優質辦公環境，彈性化上下班制度及慶生會活動\n\n【福利制度】\n◆ 薪獎類：年終獎金、盈餘獎金、提案獎金、員工酬勞、模範勞工表揚\n◆ 禮金類：三節禮金、生日禮金、勞動節禮金\n◆ 休閒類：員工旅遊、社團活動\n◆ 補助類：結婚禮金、生育補助、住院慰問金、子女教育獎學金\n◆ 保險類：勞保、健保、團體意外險、完善健康檢查\n\n歡迎加入鋼鐵人行列 共創未來!",
+        "公司名稱": "東和鋼鐵企業股份有限公司",
+        "產業描述": "鋼鐵基本工業",
+        "最低薪資": 48000,
+        "最高薪資": 58000,
+        "學歷要求代碼清單": [
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003045",
+                "description": "Python"
+            }
+        ],
+        "目前應徵人數": 15,
+        "工作連結": "https://www.104.com.tw/job/71ewl"
+    },
+    {
+        "編號": 55,
+        "發布日期": "20260108",
+        "職缺名稱": "AD31663 軟體開發工程師",
+        "工作內容": "1.負責前後端系統與API的設計、開發與維護。\r\n2.規劃與設計資料庫，進行 schema 設計與資料處理。\r\n3.協助系統部署、監控與維運，持續進行效能與穩定性優化。\r\n4.依需求參與 AI 模組整合，將 AI 能力導入既有系統。",
+        "公司名稱": "華碩電腦股份有限公司",
+        "產業描述": "電腦及其週邊設備製造業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            4,
+            5
+        ],
+        "具體的軟硬體技能要求": [],
+        "目前應徵人數": 38,
+        "工作連結": "https://www.104.com.tw/job/8jet3"
+    },
+    {
+        "編號": 56,
+        "發布日期": "20260721",
+        "職缺名稱": "Machine Learning Engineer (CV) 機器學習工程師 (電腦視覺)(24013102)",
+        "工作內容": "✅Qualifications\n▪️Holds a Master’s degree or has equivalent hands-on experience.\n▪️Has experience with machine learning frameworks(e.g., PyTorch, HuggingFace, PyTorch Lightning).\n▪️Is comfortable coding in Python, and familiar with SQL, Git, and Web API tools like Flask or FastAPI.\n▪️Has experience working on machine learning projects — from experimentation to deployment.\n▪️Enjoys working in a team and communicates ideas clearly and effectively.\nIf you’re curious, hands-on, and always up for a new challenge — that’s a big plus!\n\n▶About the Job◀\nHi! We’re the DCS Team(Department of Cognition and Sensing)— a vibrant group of machine learning engineers, data scientists, and software architects who love exploring new ideas and building meaningful solutions with AI.\nWe work on cutting-edge machine learning applications, especially in the areas of Computer Vision(CV)and Multi-modal AI. Whether it’s extracting key data from documents, generating image captions, or building smart visual search systems — we’re passionate about bringing intelligence into daily workflows and helping people save time and energy.\nOur team culture is open, experimental, and supportive. We’re not afraid to try new things, break stuff, and celebrate wins — big or small. You'll get the chance to work on real-world problems, collaborate across teams, and see your ideas come to life in products used by real customers.\n\n▶Our Focus Areas◀\nWe work on:\n▪️Visual Document Understanding(VDU)\nExtracting meaningful data from complex documents like receipts, invoices, and contracts.\n▪️Key Information Extraction(KIE)\nPulling out key details like names, dates, and prices from scanned or digital documents.\n▪️Image Captioning\nTeaching machines to describe what they see — helpful for accessibility, search, and context.\n▪️Visual Search(Multi-RAG)\nEnabling smart search experiences by combining image and text queries.\n▪️Visual Question Answering(VQA)\nAnswering questions about visual content, combining CV and natural language understanding.\n▪️Multi-modal Applications\nBuilding systems that integrate multiple inputs — like image + text — to solve complex tasks.\nWe collaborate closely with other business teams to explore real-world use cases, deliver solutions, and iterate quickly. You’ll also have the opportunity to attend tech conferences, study SOTA papers, and share what you learn with our internal community.\n\n▶What Your Day-to-Day Might Look Like◀\nLife at DCS is a mix of research and engineering\nSome days, you’ll feel like a researcher: reading papers, designing experiments, preparing datasets, or testing new model architectures. Other days, you’ll be deep into engineering work — building internal frameworks, packaging models into APIs, and deploying models at scale.\nHere’s a brief overview of our daily rhythm:\n▪️Small, mission-based squads working on different goals(VDU, visual search, etc.), with lots of cross-team collaboration.\n▪️Warm-up meetings to sync up on goals, share progress, and ask for support.\n▪️Journal clubs to discuss the latest research, tools, or techniques.\n▪️Demos and retros to present your work and reflect on what’s working.\n⭐We love building, sharing, and growing together — both technically and personally.\n\n▶Responsibilities◀\nAs part of the DCS team, you’ll:\n▪️Design and build ML-powered solutions — from model training to wrapping them into APIs.\n▪️Stay updated on the latest SOTA research and apply novel ideas in real-world scenarios.\n▪️Collaborate with other business teams to design ML-driven features that meet customer needs.\n▪️Optimize and deploy models to run efficiently across various environments — including on-prem devices and cloud infrastructure.\n\nReady to join us and build smarter things together?\nWe’d love to hear from you — whether you’re passionate about machine learning, excited about vision or multi-modal challenges, or simply curious about what we’re building at DCS. Let’s talk :)",
+        "公司名稱": "叡揚資訊股份有限公司",
+        "產業描述": "電腦軟體服務業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003045",
+                "description": "Python"
+            }
+        ],
+        "目前應徵人數": 29,
+        "工作連結": "https://www.104.com.tw/job/889ho"
+    },
+    {
+        "編號": 57,
+        "發布日期": "20260723",
+        "職缺名稱": "生成式AI應用工程師 Generative AI Application Engineer",
+        "工作內容": "【關於我們｜About Us】\n\n我們是深耕業界多年的專業系統整合商旗下的 AI & Data 團隊，專注於為金融業與高科技製造業的頂尖客戶，提供從數據到智慧的端到端解決方案。\n\n團隊由大數據（Splunk）與生成式 AI 的專家組成，你將加入我們快速成長的 GenAI 核心小組。我們與眾不同之處，在於深度整合公司既有的資安業務，你將有獨一無二的機會，打造結合大型語言模型（LLM）與資安自動化響應（SOAR）的前瞻性應用。如果你渴望解決真實且複雜的商業問題，並親手將 AI 技術落地，這裡就是你的舞台。\n\n\n【你要做什麼｜What You'll Do】\n\n你將根據你的經驗與志向，參與以下一項或多項任務：\n\n● 客戶導向的方案設計：直接面對金融與製造業客戶，將其商業痛點轉化為可行的生成式 AI 技術解決方案。\n● 核心應用開發： 主力發展 RAG（檢索增強生成）應用、AI Agent，及為特定產業（如製造業）打造的知識管理與流程優化系統。\n● 獨特的資安整合：參與業界罕見的專案，將 GenAI 技術與 SOAR 平台整合，打造次世代的智慧資安維運中心（AI-driven SOC）。\n● 模型部署與維運：負責 LLM 的部署策略，從 API 串接到開源模型私有化部署，並建立評估指標，確保系統的穩定與可靠。\n● （資深）技術領導與賦能： 帶領專案的技術攻堅，進行架構設計，並有機會指導團隊中的初階成員。\n\n\n【我們希望你具備｜What We’re Looking For】\n\n我們正在尋找兩種不同潛力的夥伴，歡迎對號入座：\n\n如果你是【資深工程師 Senior Engineer】（3年以上經驗）：\n\n● 具備 Python 開發 RESTful API 的豐富實務經驗（Flask／FastAPI）。\n● 擁有從 0 到 1 建構或深度優化 RAG 系統的實戰經驗。\n● 熟悉主流 LLM 生態（OpenAI, LLaMA, Mistral等），並有私有化部署或 Fine-tuning 經驗者佳。\n● 精通 Docker 容器化技術，並有 CI／CD 流程實作經驗。\n● （加分）具備客戶溝通或專案管理經驗，能獨立分析並解決問題。\n\n\n如果你是【應屆畢業生 / 初階工程師 Junior Engineer】（0-2年經驗）：\n\n● 具備扎實的 Python 程式設計基礎，了解 Web API 基本概念。\n● 對 LLM、RAG、Prompt Engineering 等 GenAI 核心技術有強烈的熱情與學習動力，並能展示相關的個人專案或研究成果。\n● 熟悉 Linux 環境與 Git 操作。\n● 具備快速學習與解決問題的能力，渴望將理論知識應用於真實世界。\n\n\n【為什麼要加入我們｜Why Join Us?】\n\n● 接觸頂級客戶： 你的工作將直接服務國內金融業與製造業的龍頭企業，解決他們最核心的挑戰。\n● 獨特的技術賽道： 我們提供市場上稀有的「GenAI + Cybersecurity」雙重經驗，為你的職涯打造難以被取代的護城河。\n● 高影響力的核心團隊： 你將成為 GenAI 業務的早期核心成員，你的貢獻將被看見，並直接影響團隊的發展方向。\n● 清晰的成長路徑： 我們提供資源讓初階工程師成長為獨當一面的專家，也提供舞台讓資深工程師發揮技術領導力。\n\n#2026career",
+        "公司名稱": "動力安全資訊股份有限公司",
+        "產業描述": "電腦系統整合服務業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            4,
+            5
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001001007",
+                "description": "Linux"
+            },
+            {
+                "code": "12001001020",
+                "description": "Shell"
+            },
+            {
+                "code": "12001004003",
+                "description": "ANSI SQL"
+            }
+        ],
+        "目前應徵人數": 22,
+        "工作連結": "https://www.104.com.tw/job/8tlyr"
+    },
+    {
+        "編號": 58,
+        "發布日期": "20260723",
+        "職缺名稱": "研發部-AI應用工程師【全職】",
+        "工作內容": "【虛實交錯x嶄新未來x庫識科技】\n庫識科技致力於推動數位化互動解決方案，透過虛實整合應用，讓教育訓練數位化、方便化、可重複、可互動，實現高效率的培訓方式，並能夠節省傳統教育訓練的龐大開銷。你在這裡可以使用最新的AR/VR/MR等相關設備，也能夠在庫識科技實現你的創新想法。\n\n【為什麼需要您】\n我們正在打造結合 XR 管理平台與AI互動式學習系統的下一代解決方案，實現真正能與使用者雙向互動的數位學習體驗。\n因此，我們需要一位能獨立思考的AI應用工程師。能夠寫穩定的 API，也懂得佈署、監控與最佳化系統。如果你對 FastAPI、Docker、Linux 部署、資料庫設計（PostgreSQL、MySQL）與 AI 模型應用（如 ML、RAG、OpenAI API 整合）有經驗也有興趣的話，這將是您能盡情發揮的舞台。\n\n【工作內容】\n-  AI應用系統架構設計\n-  開發公司AI產品與API\n-  提升既有RAG知識庫效能與準確率\n-  研究與開發AI新技術\n-  其他專案與AI整合\n\n【具備條件】\n-  熟悉 Python 與後端開發流程\n-  熟悉 FastAPI, RESTful API 之設計與開發經驗\n-  熟悉 LLM, RAG, Agent\n-  熟悉資料庫操作與設計（PostgreSQL、MySQL、SQL Server 皆可）\n-  熟悉 Docker 建構與部署流程\n-  熟悉 Git 版本控管與團隊協作流程(我們用Gitea)\n-  具備伺服器或 GCP 雲端部署經驗（Compute Engine、Cloud Run、SQL 等）\n-  具備系統佈署與維運經驗（Linux / Nginx / SSL / Logging）\n-  獨立解決問題與快速學習能力，能針對新技術快速掌握核心概念\n-  良好的團隊合作與主動溝通能力，能與團隊協作開發\n-  API 文件撰寫與版本管理經驗\n\n【加分條件】\n-  熟悉主流 LLM API 串接（如 OpenAI, Gemini, Claude 等）\n-  具備本地模型部署與推論經驗（如 Ollama, vLLM, LM Studio）\n-  熟悉 RAG 架構設計與應用 (如Graph RAG, LLM Wiki)\n-  曾有過 Fine-tuning 或模型訓練實作經驗\n-  了解 MCP 架構與代理應用",
+        "公司名稱": "庫識科技有限公司",
+        "產業描述": "電腦軟體服務業",
+        "最低薪資": 46000,
+        "最高薪資": 72000,
+        "學歷要求代碼清單": [
+            4,
+            5
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001002018",
+                "description": "Git"
+            },
+            {
+                "code": "12001003097",
+                "description": "LLM"
+            },
+            {
+                "code": "12001004032",
+                "description": "MySQL"
+            },
+            {
+                "code": "12001004039",
+                "description": "PostgreSQL"
+            },
+            {
+                "code": "12001004041",
+                "description": "RDBMS"
+            },
+            {
+                "code": "12001003093",
+                "description": "Cloud"
+            },
+            {
+                "code": "12001001007",
+                "description": "Linux"
+            }
+        ],
+        "目前應徵人數": 55,
+        "工作連結": "https://www.104.com.tw/job/92t8b"
+    },
+    {
+        "編號": 59,
+        "發布日期": "20260727",
+        "職缺名稱": "AI應用工程師",
+        "工作內容": "我們正在尋找對 AI Agent、LLM、生成式 AI 與 AI Automation 充滿熱情的AI工程師。\n您將參與從 Agent Workflow、RAG、Multi-Agent 到企業級 AI Platform 的完整開發流程。\n我們不只做概念驗證（PoC），更致力於將最前沿的 AI 技術（如 MCP 協定、LangGraph）真正落地於實際的商業場景。\n\n\n【職務內容】\n1.  AI Agent 應用開發與協助：\n◆  協助開發、測試AI Agent系統與相關Framework。\n◆  協助實作與調校Agent的規劃（Planning）、記憶（Memory）等基礎機制。\n\n2.  API 與工具串接：\n◆  負責主流LLM API（OpenAI, Claude, Gemini, Ollama等）的對接、測試與異常處理。\n◆  協助開發與維護Tool Calling 功能，串接內部系統與第三方 API。\n◆  協助MCP（Model Context Protocol）基礎服務的測試與元件開發。\n\n3.  RAG 知識庫維護與優化：\n◆  協助維護企業RAG Pipeline，處理文件解析、清洗與資料匯入流程。\n◆  協助調整Prompt、Embedding 與檢索參數，配合測試並優化檢索品質。\n\n4.  後端服務與測試：\n◆  使用Java或Python (FastAPI)撰寫與維護AI平台的基礎微服務。\n◆  撰寫自動化測試腳本（如LLM輸出品質評估、API 壓力測試），確保系統穩定度。\n◆  協助追蹤與整理國內外最新的開源AI Agent技術文件。\n\n5.  工作技能：AI Agent、RAG、Prompt Engineering、Vector Database、FastAPI、Docker、Python、Java、PostgreSQL、Redis\n\n\n【身為一位工程師，你為什麼選擇<關網資訊>】\n1.  紙本發票電子化為國內發展趨勢，我們在產業內知名度數一數二。\n2.  鼓勵團隊學習，我們擁有多元學習機會，更有機會挑戰不同的技術。\n3.  彈性上下班制度，不用為了趕上班而飆車、奔跑。\n4.  苦惱程式寫不出來時，不妨至神奇零食櫃探索今天生出了什麼新點心\n5.  特定節日／週休二日前一天提早下班小確幸，提前開始 Happy Night！\n6.  把員工放在心上，各種人生大事祝福少不了（生日假／結婚禮金／生育禮金／旅遊補助…等）\n7.  我們有優於業界的年度調薪制度、工作獎勵制度。 \n8.  扁平化組織，沒有繁文縟節，我們非常在意員工的感受！\n\n\n【如果你有這項優勢，幫你大加分！】\n1.  曾使用過 LangChain、LlamaIndex 或 LangGraph 做出個人Side Project。\n2.  曾有操作Qdrant、Chroma 等Vector Database的實際經驗。\n3.  曾嘗試在本地部署開源模型（如使用Ollama跑Qwen、Llama 等）。\n4.  具備基本異步程式開發（Asyncio）的概念。\n5.  具備資安或系統監控基礎概念。",
+        "公司名稱": "關網資訊股份有限公司",
+        "產業描述": "其它軟體及網路相關業",
+        "最低薪資": 45000,
+        "最高薪資": 60000,
+        "學歷要求代碼清單": [
+            3,
+            4,
+            5
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003025",
+                "description": "Java"
+            },
+            {
+                "code": "12001004039",
+                "description": "PostgreSQL"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            }
+        ],
+        "目前應徵人數": 50,
+        "工作連結": "https://www.104.com.tw/job/92q7v"
+    },
+    {
+        "編號": 60,
+        "發布日期": "20260721",
+        "職缺名稱": "AI軟體工程師 #美商 #重視Work-Life Balance #Full-Stack",
+        "工作內容": "•   1+ years of professional full-stack application development\n•   1+ years of professional framework development (public or private)\n•   1+ years of experience supporting code you authored\n•   Experience working across teams to understand problem domains and design of appropriate solutions\n•   Experience working across teams to reduce design complexity and improve domain logic\n•   Experience finding solutions to problems on your own through independent effort\n•   A general yet all-consuming passion for learning new technologies, languages and/or domains in and out of work",
+        "公司名稱": "艾貝科思有限公司",
+        "產業描述": "電腦軟體服務業",
+        "最低薪資": 55000,
+        "最高薪資": 9999999,
+        "學歷要求代碼清單": [
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003025",
+                "description": "Java"
+            },
+            {
+                "code": "12001006017",
+                "description": "JavaScript"
+            }
+        ],
+        "目前應徵人數": 64,
+        "工作連結": "https://www.104.com.tw/job/5ddwm"
+    },
+    {
+        "編號": 61,
+        "發布日期": "20260522",
+        "職缺名稱": "[研究]健康台灣深耕計畫辦公室：教學部/資訊工程師(約用人員)",
+        "工作內容": "1.「健康台灣深耕計畫」範疇二之計畫項目執行：計畫相關（如培訓課程、學習歷程、作業流程、考核、認證等）模組設計與開發上線 \n2.「健康台灣深耕計畫」範疇二之單據整理、經費彙整及核銷作業 \n3.其他單位主管交辦事項",
+        "公司名稱": "醫療財團法人徐元智先生醫藥基金會亞東紀念醫院",
+        "產業描述": "醫院",
+        "最低薪資": 52600,
+        "最高薪資": 78600,
+        "學歷要求代碼清單": [
+            5
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001008003",
+                "description": "Excel"
+            },
+            {
+                "code": "12001008012",
+                "description": "PowerPoint"
+            },
+            {
+                "code": "12001008016",
+                "description": "Word"
+            }
+        ],
+        "目前應徵人數": 0,
+        "工作連結": "https://www.104.com.tw/job/8wwil"
+    },
+    {
+        "編號": 62,
+        "發布日期": "20260727",
+        "職缺名稱": "Senior Full-Stack Engineer",
+        "工作內容": "Berry AI builds AI-powered operations platforms for QSR restaurants — drive-thru analytics, loss prevention, and store management tooling deployed across thousands of locations across the US — and growing. We're hiring a Senior Full-Stack Engineer who ships product features fast and brings the operational discipline to run them reliably.\n\n\n____________________________\n\n\nWhat you'll work on\n \n■ Ship product features end-to-end across our hybrid cloud-edge architecture — from edge services through cloud APIs to the daily analytics restaurant operators rely on.\n\n■ Build out our data platform — data ingestion pipelines from thousands of stores, dbt models, and the warehouse powering our dashboards.\n\n■ Collaborate with our AI engineers to turn their models into product features — clean APIs, intuitive UIs, and the insights they unlock.\n\n■ Contribute to the operational backbone — Ansible playbooks, CI/CD pipelines, and observability — that lets us deploy, monitor, and operate the fleet.\n\n• Strengthen our on-call practice — leading postmortems, sharpening alerting and runbooks, and turning incidents into durable fixes.\n\n____________________________\n\n\nYou're a strong fit if you have\n\n■ 5+ years shipping production web applications, with deep experience in TypeScript (React/Vue/Angular) and Python (FastAPI/Django/Flask).\n\n■ A track record of owning features end-to-end — schema design, API contracts, frontend state, deployment, and post-launch iteration.\n\n■ Strong cloud and system-design fundamentals — designing for AWS/GCP at scale (compute, storage, autoscaling), clean REST/GraphQL contracts, and async/event-driven pipelines.\n\n■ Deep SQL and data-modeling experience — PostgreSQL at scale, dimensional modeling for analytics, and dbt or equivalent transformation tooling.\n\n■ Disciplined practice of DevOps and SRE — metrics (Prometheus, vmagent, Grafana), structured logging, tracing, runbooks.\n____________________________\n\n\nBonus points\n\n■ Experience managing fleets of on-prem/edge devices.\n\n■ Experience with real-time/streaming systems (RTSP, WebRTC, MediaMTX).\n\n■ Experience with Apache Superset or other data-platform / analytics surfaces.\n\n\n____________________________\n\n\nOur engineering culture\n\nSmall team, high ownership, fast feedback from customers — and the operational rigor to make that velocity sustainable. Modern AI tooling — LLMs, coding agents, agent-driven workflows — is a normal part of how we work, and you're encouraged to push on what these tools can do.",
+        "公司名稱": "華捷智能股份有限公司",
+        "產業描述": "電腦軟體服務業",
+        "最低薪資": 1200000,
+        "最高薪資": 2000000,
+        "學歷要求代碼清單": [
+            3,
+            4,
+            5
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001006043",
+                "description": "Django"
+            },
+            {
+                "code": "12001005023",
+                "description": "AWS"
+            },
+            {
+                "code": "12001005024",
+                "description": "Google Cloud"
+            }
+        ],
+        "目前應徵人數": 0,
+        "工作連結": "https://www.104.com.tw/job/91n5h"
+    },
+    {
+        "編號": 63,
+        "發布日期": "20260613",
+        "職缺名稱": "人工智慧語言模型工程師",
+        "工作內容": "正啟是一家充滿商業能量的技術公司，致力於提供創新的商務解決方案。\n我們正在尋找一名具AI經驗、熟悉自然語言處理與語言模型的AI工程師來加入我們充滿活力的團隊，一同開發多個AI/AIoT平台，並讓最新技術實際落地於產業應用中。\n\n如果你擁有以下部分條件，你將在這個職位上做出最大的貢獻：\n⁍ 精通Python並具備深度學習框架，如PyTorch/TensorFlow使用經驗\n⁍ 熟悉自然語言處理NLP與語言模型LLM基礎原理，包括Transformer、詞嵌入、語言生成與理解\n⁍ 有語言資料處理 (清洗、標註、切分)、模型微調(fine-tune)、Prompt Engineering或RAG流程經驗\n⁍ 能將語言模型服務化：掌握API開發，如FastAPI、後端模型部署、版本控管、與前端/全端整合\n⁍ 熟悉軟體工程實務：Git、CI/CD、自動化部署，具備團隊協作與跨部門溝通能力\n\n其他加分條件：\n⁍ 曾於私有/內網環境部署大型語言模型，例如:llama.cpp\n⁍ 具備模型優化經驗（量化、蒸餾、分散式訓練）\n⁍ 熟悉、曾接觸或想要進一步接觸大型語言模型LLM\n⁍ 有雲端/內網部署、MLOps 經驗者尤佳\n⁍ 數學、物理相關科系\n⁍ 想要追求將AI新技術應用在實際的產業領域的研究愛好者\n⁍ 對於新技術、新硬體、不同產業導入AI應用有熱情\n\n我們提供：\n⁍ 績效調薪和獎勵計劃。\n⁍ 彈性的上下班和特休假制度。\n\nAI技術日新月異，經驗與理論可以做中學，但我們誠摯歡迎具有熱情、看完上述關鍵字能夠打從心裡找到熱情的夥伴來進一步面談聊聊，加入我們吧！",
+        "公司名稱": "正啟科技股份有限公司",
+        "產業描述": "電腦系統整合服務業",
+        "最低薪資": 40000,
+        "最高薪資": 9999999,
+        "學歷要求代碼清單": [
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003088",
+                "description": "NLP"
+            },
+            {
+                "code": "12001003097",
+                "description": "LLM"
+            },
+            {
+                "code": "12001003086",
+                "description": "PyTorch"
+            },
+            {
+                "code": "12001003087",
+                "description": "tensorflow"
+            },
+            {
+                "code": "12001003092",
+                "description": "MLOPs"
+            },
+            {
+                "code": "12001002018",
+                "description": "Git"
+            }
+        ],
+        "目前應徵人數": 0,
+        "工作連結": "https://www.104.com.tw/job/8v6wd"
+    },
+    {
+        "編號": 64,
+        "發布日期": "20260727",
+        "職缺名稱": "資訊系統工程師(F)",
+        "工作內容": "1. 網頁前後端開發經驗。\n2. SQL資料庫觀念或使用經驗。\n3. python/FastAPI開發經驗。\n4. 網頁系統導入經驗。\n5. 使用AI工具及應用。\n6. 主管交辦及行政工作之協助。",
+        "公司名稱": "鼎漢國際工程顧問股份有限公司",
+        "產業描述": "其他專業／科學及技術業",
+        "最低薪資": 40000,
+        "最高薪資": 60000,
+        "學歷要求代碼清單": [
+            3,
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001004031",
+                "description": "MS SQL"
+            }
+        ],
+        "目前應徵人數": 0,
+        "工作連結": "https://www.104.com.tw/job/8tnue"
+    },
+    {
+        "編號": 65,
+        "發布日期": "20260707",
+        "職缺名稱": "網頁全端工程師（南港新創）",
+        "工作內容": "本職位為上市公司陞泰科技(8072)投資之新創公司【Atlancube 涵容科技】職缺。\n我們是一個平均年齡不到30歲的團隊，有實務經驗、有想法、有夢想。\n新創公司的熱情與上市公司資源的結合，更加提升團隊、資源穩定性與產品實現性，誠徵有想法、想挑戰的夥伴。\n\n【職務內容】\nVMS 影像分析管理系統研發：\n1. 網頁操作介面設計以及程式撰寫 (Vue.js)。\n2. 瀏覽器影像串流播放之相關處理。\n3. API 伺服器架設與 RESTful WebAPI 設計與撰寫。(FastAPI, Python)\n4. 基本影像辨識研發與撰寫。\n5. ONVIF 攝影機串流影像接收與處理。\n6. 攝影機影像儲存與索引。\n\n本團隊採用敏捷開發模式，積極討論並快速調整方向。\n嚴謹的 code review 機制，建立品質優良的軟體系統，並可提升個人經驗與實力。",
+        "公司名稱": "陞泰科技股份有限公司",
+        "產業描述": "消費性電子產品製造業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            4,
+            5
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001001007",
+                "description": "Linux"
+            },
+            {
+                "code": "12001001020",
+                "description": "Shell"
+            },
+            {
+                "code": "12001002018",
+                "description": "Git"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001006038",
+                "description": "VueJS"
+            }
+        ],
+        "目前應徵人數": 2,
+        "工作連結": "https://www.104.com.tw/job/8f8sx"
+    },
+    {
+        "編號": 66,
+        "發布日期": "20260610",
+        "職缺名稱": "全遠端php程式開發工程師(AI-First Coding)",
+        "工作內容": "工作地點（全遠端工作） \n\n關於這個職位\n我們正在找一位「會寫程式，也懂得用 AI 把產出速度拉到 2～5 倍」的開發工程師。\n你將使用 ChatGPT / Claude / Copilot 等工具，搭配良好的工程方法（測試、Code Review、CI/CD），把需求快速轉成可維護、可上線的產品功能。\n\n必備條件\n具備任一主流語言實作經驗：Python、PHP（擇一或多項）三年以上開發經驗\n2 年以上 AI/LLM 實戰。「自動化」實戰\n了解 Web 基礎：HTTP、REST API、資料庫（MySQL/PostgreSQL 其一與 Docker 容器化。）\n能把 AI 產出的程式碼「看懂、修正、補齊測試、負責上線」\n具備基本版本控制觀念：Git、分支流程、PR/Code Review\n\n加分條件（有越多越好）\n有 AI 輔助開發實戰：Copilot、Cursor、ChatGPT、Claude 等（能提出你的工作流）\n熟悉任一框架：React/Next.js、Vue/Nuxt、Laravel、Django/FastAPI、Spring Boot\n有 CI/CD、Docker、雲端（AWS/GCP/Azure）或主機維運經驗\n有資安概念：OWASP Top 10、輸入驗證、權限控管、日誌/監控\n做過自動化：腳本、爬蟲、批次任務、整合第三方（LINE、CRM、金流、簡訊、Email）\n\n公司全額補助 : Claude Code, Cursor, GitHub , ChatGPT Plus。\n結案績效獎金 : 約2-10萬以上\n\n你會負責的工作內容 : \n1. 做過正式上線的 SaaS 或大型網站\n2. 熟悉前後端架構與資料庫設計\n3. 懂會員系統、權限控管、多租戶架構\n4. 有處理高併發、快取、Queue、CDN、壓力測試的經驗\n5. 懂部署、監控、Log、Rollback、CI/CD\n6. 有金流、訂閱制、企業後台經驗加分\n7. 但更重要的是：你能審查、重構、維護 AI 產出的程式碼 \n\nWeb/後端功能開發與維護\n建立與優化開發流程：Prompt 範本、Coding Guideline、共用元件、錯誤排查 SOP\n撰寫測試（單元/整合）、除錯、效能與資安基本檢查\n與 PM/設計/業務協作，將需求落地成可交付成果\\\n\n應徵方式\n請提供：\nGitHub / 程式開發網址作品集（必須）",
+        "公司名稱": "戰國策網路科技股份有限公司",
+        "產業描述": "網際網路相關業",
+        "最低薪資": 50000,
+        "最高薪資": 80000,
+        "學歷要求代碼清單": [
+            4,
+            5
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001002016",
+                "description": "Github"
+            },
+            {
+                "code": "12001003099",
+                "description": "Prompt"
+            }
+        ],
+        "目前應徵人數": 3,
+        "工作連結": "https://www.104.com.tw/job/8wzk0"
+    },
+    {
+        "編號": 67,
+        "發布日期": "20260706",
+        "職缺名稱": "全遠端php程式開發工程師(AI-First Coding)",
+        "工作內容": "有網路開店系統、pos、訂餐系統  SAAS服務開發經驗\n\n工作型態\n全職／正職（全遠端工作）\n\n關於這個職位\n我們正在找一位「會寫程式，也懂得用 AI 把產出速度拉到 2～5 倍」的開發工程師。\n你將使用 ChatGPT / Claude / Copilot 等工具，搭配良好的工程方法（測試、Code Review、CI/CD），把需求快速轉成可維護、可上線的產品功能。\n\n你會負責的工作內容\n使用 AI 工具協助開發：需求拆解 → 產生初稿 → 驗證/修正 → 測試 → 上線\nWeb/後端功能開發與維護\n建立與優化開發流程：Prompt 範本、Coding Guideline、共用元件、錯誤排查 SOP\n撰寫測試（單元/整合）、除錯、效能與資安基本檢查\n與 PM/設計/業務協作，將需求落地成可交付成果\n\n必備條件\n具備任一主流語言實作經驗：Python、PHP（擇一或多項）三年以上開發經驗\n了解 Web 基礎：HTTP、REST API、資料庫（MySQL/PostgreSQL 其一）\n能把 AI 產出的程式碼「看懂、修正、補齊測試、負責上線」\n具備基本版本控制觀念：Git、分支流程、PR/Code Review\n\n加分條件（有越多越好）\n有 AI 輔助開發實戰：Copilot、Cursor、ChatGPT、Claude 等（能提出你的工作流）\n熟悉任一框架：React/Next.js、Vue/Nuxt、Laravel、Django/FastAPI、Spring Boot\n有 CI/CD、Docker、雲端（AWS/GCP/Azure）或主機維運經驗\n有資安概念：OWASP Top 10、輸入驗證、權限控管、日誌/監控\n做過自動化：腳本、爬蟲、批次任務、整合第三方（LINE、CRM、金流、簡訊、Email）\n\n績效獎金 : 約1-3萬以上\n\n應徵方式\n請提供：\nGitHub / 程式開發網址作品集（必須）",
+        "公司名稱": "戰國策網路科技股份有限公司",
+        "產業描述": "網際網路相關業",
+        "最低薪資": 60000,
+        "最高薪資": 80000,
+        "學歷要求代碼清單": [
+            4,
+            5
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001002016",
+                "description": "Github"
+            },
+            {
+                "code": "12001003099",
+                "description": "Prompt"
+            }
+        ],
+        "目前應徵人數": 2,
+        "工作連結": "https://www.104.com.tw/job/8y1bs"
+    },
+    {
+        "編號": 68,
+        "發布日期": "20260701",
+        "職缺名稱": "行政-健康台灣深耕計畫-AI 模型開發工程師 (AI Model Engineer)",
+        "工作內容": "前言\n我們誠摯邀請具備深度學習與系統實務經驗的AI工程師，加入我們的研發團隊。\n這裡結合臨床專業與人工智慧技術，共同打造能真正改善醫療照護品質的創新解決方案。 \n學歷要求\n碩士以上學歷\n領域：資訊工程、電機工程、資訊管理、資料科學、醫學資訊、人工智慧相關科系\n優先科系\n資訊工程（Computer Science / Engineering）\n電機工程（Electrical Engineering）\n資訊管理（Information Management）\n資料科學（Data Science / AI）\n醫學資訊（Biomedical / Medical Informatics）\n工作經驗\n具 3 年以上 深度學習模型開發與實際應用經驗\n熟悉 醫療 AI、NLP 或多模態模型 開發流程尤佳\n具模型從「訓練 → 驗證 → 上線部署」完整經驗者優先\n專業技能\n1.\t熟悉 Python，精通 PyTorch 或 TensorFlow 深度學習框架\n2.\t具 RAG (Retrieval-Augmented Generation) 或 LLM (Large Language Model) 應用開發經驗\n3.\t熟悉 LangChain 或相關生成式 AI 框架\n4.\t熟悉 RESTful API 服務設計與部署（具 FastAPI / Flask / Kubernetes 經驗尤佳）\n5.\t熟悉 Docker 容器化、Git 版本控制、Linux 系統操作\n6.\t具 AI 模型效能監測、優化與自動化部署 經驗\n加分條件\n1.\t曾參與醫療 AI 專案，熟悉 PACS、RIS、HIS 系統整合\n2.\t具醫學影像或生理數據分析模型開發經驗（分類、偵測、分割、多模態）\n3.\t具 API 架構設計 或 資安防護機制 經驗\n4.\t有學術或技術成果發表（研討會、期刊、產品展示）\n5.\t有醫院或臨床系統開發經驗\n6.\t具團隊協作與專案管理能力\n工作內容\n1.\tAI 模型開發與訓練\n建立與優化影像、文本、RAG 等深度學習模型\n資料集前處理、分析、標註與管理\n模型微調 (Fine-tuning) 與效能驗證\n2.\t系統整合與部署\n將模型封裝為 API 服務並上線\n建置自動化部署與版本控制機制\n監控服務效能、記憶體與延遲並優化\n3.\t技術文件與研究支持\n撰寫計畫書、論文技術部分、系統設計文件\n與臨床、研究團隊協作，將 AI 模型應用於臨床情境\n4.\t其他主管交辦事項\n包含技術驗證、POC 建置、AI 安全評估等\n個人特質\n具強烈學習熱忱與問題解決能力\n具良好溝通協作能力，能與臨床人員及研究人員共同開發\n對醫療 AI 的落地應用具有使命感與社會責任感",
+        "公司名稱": "佛教慈濟醫療財團法人台北慈濟醫院",
+        "產業描述": "醫院",
+        "最低薪資": 47500,
+        "最高薪資": 68000,
+        "學歷要求代碼清單": [
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [],
+        "目前應徵人數": 2,
+        "工作連結": "https://www.104.com.tw/job/8v2wr"
+    },
+    {
+        "編號": 69,
+        "發布日期": "20260604",
+        "職缺名稱": "全端工程師 Full Stack Engineer (AI Product)",
+        "工作內容": "維曙智能為創新AI應用開發商，具有全球市場商業化能力。您將參與多元且前沿的 AI 專案，與跨領域團隊合作，將 AI 技術轉化為實際可落地的產品。我們的客戶遍及國內外，您將有機會參與國際級 AI 解決方案的設計與實踐。\n\nFull Stack Engineer (AI Product) 將：\n• 參與 AI 產品從 0→1 的開發過程（POC → MVP → Production） \n• 快速將資料科學模型轉化為可用產品（API / Web App / Service） \n• 與 Product Owner、Data Scientist、Product Designer 密切合作，將 AI 解決方案產品化 並根據市場反饋敏捷迭代\n• 在VUCA: 不穩定(Volatile)、不確定(Uncertain)、複雜(Complex)、和模糊(Ambiguous))環境中，完成可落地方案\n• 以 AI 為開發夥伴，加速開發流程與產品驗證（AI-native workflow） \n\n這個職位非常適合喜歡從「0打造產品」、能快速實作，並樂於將 AI 技術轉化為實際應用的工程師。\n\n【工作內容】\n• 設計與開發 Web 應用（Frontend + Backend） \n• 建構 API 與微服務（FastAPI / Node.js / Python） \n• 串接 AI 模型（RAG、ML model、推論服務） \n• 設計資料流與系統架構（Database / Queue / Cache） \n• 將 POC 優化為可部署產品（Docker / Cloud） \n• 與設計師協作實現 UI/UX \n• 與資料科學家合作，將模型整合進產品 \n• 參與產品部署與維運（CI/CD） \nAI-native 開發方式\n• 判斷並優化 AI 生成程式碼，確保可維護性與穩定性\n• 使用 AI 工具加速開發流程（coding、debug、refactor、文件生成） \n• 運用 AI 輔助進行快速原型開發，將想法快速轉化為可運作的 POC \n• 設計有效的 prompt 與開發 workflow，提升開發效率與品質 \n\n您可能參與的 AI 產品類型包含：\n• 使用 Causal Inference 的決策支援工具\n• 結合 Physical AI 的實體場域應用（如機器視覺） \n• 基於 RAG 的企業知識系統（智慧搜尋 / 文件問答） \n\n【我們期待的工作夥伴】\n• 能獨立負責模組或功能，主動推動問題解決，而非等待指示 \n• 能在資源有限與時間壓力下，快速交付可用成果（POC / MVP） \n• 偏好快速嘗試與迭代，而非過度規劃 \n AI-native 能力\n• 熟悉 AI 輔助開發流程（AI-assisted development），能將 AI 工具融入日常開發 \n• 具備「快速實作 → 驗證 → 優化」的開發習慣\n• 能評估 AI 生成程式碼的品質、風險與可維護性 \n• 能設計 prompt 與 workflow，讓 AI 成為開發效率的放大器 \n\n您的成功將體現在：\n• 能在短時間內完成可運作的 POC 或 MVP \n• 成功將 AI 模型轉化為穩定可用的產品功能 \n• 能獨立完成一個功能模組（從設計到部署） \n• 能有效運用 AI 工具提升開發效率（如縮短開發週期） \n• 在不確定需求中，仍能推動產品持續前進 \n\n【我們提供】\n• 參與最前沿 AI 技術與產品研發 \n• 支持創新與實驗的技術文化，鼓勵提出新方向 \n• 多元應用場景（醫療、生技、工業、教育等產業） \n• 內部技術交流與研討會補助等成長機會 \n\n如果您是能善用 AI 工具、喜歡快速實作並將想法轉化為產品，且樂於在不確定環境中持續迭代的工程師，誠摯邀請您來投遞履歷。\n附上 GitHub / Side Project 作品集尤佳\n\n維曙產品服務請參閱: www.vizuro.com\n我們的最新動態都在：www.linkedin.com/company/vizuro",
+        "公司名稱": "維曙智能科技有限公司",
+        "產業描述": "電腦軟體服務業",
+        "最低薪資": 800000,
+        "最高薪資": 9999999,
+        "學歷要求代碼清單": [
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001002018",
+                "description": "Git"
+            },
+            {
+                "code": "12001006038",
+                "description": "VueJS"
+            },
+            {
+                "code": "12001006036",
+                "description": "ReactJS"
+            },
+            {
+                "code": "12001006043",
+                "description": "Django"
+            },
+            {
+                "code": "12001006034",
+                "description": "Node.js"
+            }
+        ],
+        "目前應徵人數": 5,
+        "工作連結": "https://www.104.com.tw/job/8snin"
+    },
+    {
+        "編號": 70,
+        "發布日期": "20260715",
+        "職缺名稱": "後端工程師",
+        "工作內容": "1. 協助開發智能理財相關系統\n2. 協助維運智能理財產品資料庫\n3. 協助量化團隊建立相關分析報表網站\n4. 對金融商品有興趣者、有經驗者尤佳",
+        "公司名稱": "富蘭克林證券投資顧問股份有限公司",
+        "產業描述": "證券及期貨業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            4,
+            5
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001002018",
+                "description": "Git"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001004031",
+                "description": "MS SQL"
+            }
+        ],
+        "目前應徵人數": 2,
+        "工作連結": "https://www.104.com.tw/job/8diut"
+    },
+    {
+        "編號": 71,
+        "發布日期": "20260709",
+        "職缺名稱": "雲端開發工程師_I00026228",
+        "工作內容": "1.負責進行雲端帳務系統建置及整合，以及自動化流程開發 \n2.整合跨雲環境的帳務與成本管理系統（AWS、GCP、Azure），確保數據完整性與可追溯性。協助完成與成本管理相關技術實作如成本分攤、標籤治理與折扣合約等。 \n3.使用 Terraform / CloudFormation / Pulumi 等撰寫與維護 IaC 模組，支援多雲成本資料管線、儀表板平台與治理工具自動化部署。 \n4.研究並導入創新雲端技術與應用，促進內外部系統現代化與產品化。",
+        "公司名稱": "國泰金控_國泰金融控股股份有限公司",
+        "產業描述": "金融控股業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001007063",
+                "description": "Security"
+            },
+            {
+                "code": "12001004039",
+                "description": "PostgreSQL"
+            },
+            {
+                "code": "12001007022",
+                "description": "Firewall"
+            },
+            {
+                "code": "12001007045",
+                "description": "Load Balancing"
+            },
+            {
+                "code": "12001007075",
+                "description": "VPN"
+            },
+            {
+                "code": "12001007061",
+                "description": "Routers"
+            },
+            {
+                "code": "12001005023",
+                "description": "AWS"
+            }
+        ],
+        "目前應徵人數": 1,
+        "工作連結": "https://www.104.com.tw/job/8zrbp"
+    },
+    {
+        "編號": 72,
+        "發布日期": "20260715",
+        "職缺名稱": "AI 影像辨識工程師（多模態 AI）",
+        "工作內容": "歡迎對 影像辨識與多模態 AI 技術應用 有興趣的人才加入\n1.維護深度學習影像辨識相關應用（物件偵測、姿態辨識、行為分析等）解決方案\n2.依客戶需求進行影像標記、資料前處理與模型訓練\n3.協助模型訓練結果之驗證、效能評估與測試優化\n4.協助 AI 模型部署、推論效能調校與系統整合\n5.研究與導入多模態 LLM(影像/文字) 技術，提升影像理解、自動標註、自然語言查詢等能力\n6.深度學習、生成式 AI 與多模態技術之學習與研究",
+        "公司名稱": "科智企業股份有限公司",
+        "產業描述": "電腦軟體服務業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            4,
+            5
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001003097",
+                "description": "LLM"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            },
+            {
+                "code": "12001003086",
+                "description": "PyTorch"
+            },
+            {
+                "code": "12001003091",
+                "description": "OpenCV"
+            }
+        ],
+        "目前應徵人數": 3,
+        "工作連結": "https://www.104.com.tw/job/79rl5"
+    },
+    {
+        "編號": 73,
+        "發布日期": "20260721",
+        "職缺名稱": "Python 後端軟體工程師",
+        "工作內容": "1. 設計 AI 相關應用的架構及流程\n2. 以 python 開發 Web Application 及 Desktop Application\n3. 維護既有產品以及內部套件\n4. 撰寫軟體測試",
+        "公司名稱": "沐恩生醫光電股份有限公司",
+        "產業描述": "其他醫療保健服務業",
+        "最低薪資": 0,
+        "最高薪資": 0,
+        "學歷要求代碼清單": [
+            4,
+            5,
+            6
+        ],
+        "具體的軟硬體技能要求": [
+            {
+                "code": "12001001007",
+                "description": "Linux"
+            },
+            {
+                "code": "12001002018",
+                "description": "Git"
+            },
+            {
+                "code": "12001003045",
+                "description": "Python"
+            }
+        ],
+        "目前應徵人數": 6,
+        "工作連結": "https://www.104.com.tw/job/89a38"
+    }
+]
